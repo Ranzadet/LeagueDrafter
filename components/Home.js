@@ -1,7 +1,7 @@
 export default function renderHome() {
   document.querySelector("main").outerHTML = `
     <main class="home page">
-      <h1> 5v5 Competitive Drafting </h1>
+      <h1> LeagueDrafter </h1>
 
       <section class="updates">
         <h2>Recent Updates</h2>
