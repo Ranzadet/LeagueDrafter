@@ -176,9 +176,12 @@ export default function renderTeamProfile() {
           make("td", String(champion.comfort))
         );
       });
+      const championList = make("div", "", "champion-list");
 
-      card.append(details, table);
-      $("player-list").append(card);
+championList.append(table);
+
+card.append(details, championList);
+$("player-list").append(card);
     });
 }
 

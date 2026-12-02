@@ -129,3 +129,18 @@ dialog::backdrop { background: #000b; }
     grid-template-columns: 1fr;
   }
 }
+
+.champion-list {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.champion-list th {
+  position: sticky;
+  top: 0;
+  background: #1a1a1a;
+}
+
+.player-card {
+  align-items: start;
+}
