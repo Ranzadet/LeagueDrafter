@@ -5,7 +5,7 @@ from opgg.params import Region
 def main():
     opgg = OPGG()
 
-    results = opgg.search("HandOfTheCouncil#NA1", Region.NA)
+    results = opgg.search("Koala#fur", Region.NA)
 
     methods = [attr for attr in dir(results[0])]
     print(methods)

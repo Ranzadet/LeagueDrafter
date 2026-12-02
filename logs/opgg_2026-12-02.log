@@ -1,0 +1,75 @@
+[02-Dec-26 16:09:09][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 16:09:09][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'HandOfTheCouncil#NA1' in region 'NA'
+[02-Dec-26 16:09:09][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 16:09:09][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=HandOfTheCouncil%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 16:09:10][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 16:09:10][OPGG.py->opgg            : 299][INFO   ] : Fetching profiles for 1 summoners...
+[02-Dec-26 16:09:10][OPGG.py->opgg            : 448][INFO   ] : Fetching profiles for 1 summoner results
+[02-Dec-26 16:09:10][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: t7NuBl5eATWiqoZMu2MzZbAX1S9IDyp4Kzut5Z_4QT3-tWs (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/t7NuBl5eATWiqoZMu2MzZbAX1S9IDyp4Kzut5Z_4QT3-tWs/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 16:09:10][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 9469)
+[02-Dec-26 16:09:10][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 16:09:10][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 16:09:10][asyncio->base_events     :1875][ERROR  ] : Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000022DB1CF92B0>
+[02-Dec-26 16:09:10][asyncio->base_events     :1875][ERROR  ] : Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000022DB1D770C0>, 264347.8588118)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000022DB1CF9400>
+[02-Dec-26 16:09:22][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 16:09:22][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Goruk#N1864' in region 'NA'
+[02-Dec-26 16:09:22][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 16:09:22][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Goruk%23N1864&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 16:09:22][OPGG.py->utils           : 305][INFO   ] : Found 0 results for region NA
+[02-Dec-26 16:09:22][OPGG.py->opgg            : 299][INFO   ] : Fetching profiles for 0 summoners...
+[02-Dec-26 16:09:22][OPGG.py->opgg            : 443][WARNING] : All provided search results were missing summoner IDs. Skipping profile fetch.
+[02-Dec-26 16:09:22][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 0 results.
+[02-Dec-26 16:09:22][asyncio->base_events     :1875][ERROR  ] : Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001E7A1FB92B0>
+[02-Dec-26 16:09:22][asyncio->base_events     :1875][ERROR  ] : Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001E7A20370C0>, 264359.9619517)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001E7A1FB9400>
+[02-Dec-26 16:09:37][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0'})
+[02-Dec-26 16:09:37][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Goruk#1864' in region 'NA'
+[02-Dec-26 16:09:37][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 16:09:37][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Goruk%231864&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0'})
+[02-Dec-26 16:09:38][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 16:09:38][OPGG.py->opgg            : 299][INFO   ] : Fetching profiles for 1 summoners...
+[02-Dec-26 16:09:38][OPGG.py->opgg            : 448][INFO   ] : Fetching profiles for 1 summoner results
+[02-Dec-26 16:09:38][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0'})
+[02-Dec-26 16:09:38][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7483)
+[02-Dec-26 16:09:38][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 16:09:38][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 16:09:38][asyncio->base_events     :1875][ERROR  ] : Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000022B199292B0>
+[02-Dec-26 16:09:38][asyncio->base_events     :1875][ERROR  ] : Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000022B199AB0C0>, 264375.672478)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000022B19929400>
+[02-Dec-26 16:09:56][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 16:09:56][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Koala#fur' in region 'NA'
+[02-Dec-26 16:09:56][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 16:09:56][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Koala%23fur&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 16:09:56][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 16:09:56][OPGG.py->opgg            : 299][INFO   ] : Fetching profiles for 1 summoners...
+[02-Dec-26 16:09:56][OPGG.py->opgg            : 448][INFO   ] : Fetching profiles for 1 summoner results
+[02-Dec-26 16:09:56][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 9CtDdH7E7luf6c_SEU0kgTaHq8RKLOmdVXyPFqDWuvooxRb6 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/9CtDdH7E7luf6c_SEU0kgTaHq8RKLOmdVXyPFqDWuvooxRb6/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 16:09:56][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 6602)
+[02-Dec-26 16:09:56][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 16:09:56][asyncio->base_events     :1875][ERROR  ] : Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000002242AED92B0>
+[02-Dec-26 16:09:56][asyncio->base_events     :1875][ERROR  ] : Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000002242AF570C0>, 264394.0747667)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000002242AED9400>
+[02-Dec-26 16:36:15][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 16:36:15][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Koala#fur' in region 'NA'
+[02-Dec-26 16:36:15][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 16:36:15][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Koala%23fur&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 16:36:16][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 16:36:16][OPGG.py->opgg            : 299][INFO   ] : Fetching profiles for 1 summoners...
+[02-Dec-26 16:36:16][OPGG.py->opgg            : 448][INFO   ] : Fetching profiles for 1 summoner results
+[02-Dec-26 16:36:16][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 9CtDdH7E7luf6c_SEU0kgTaHq8RKLOmdVXyPFqDWuvooxRb6 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/9CtDdH7E7luf6c_SEU0kgTaHq8RKLOmdVXyPFqDWuvooxRb6/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 16:36:16][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 6602)
+[02-Dec-26 16:36:16][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 16:36:16][asyncio->base_events     :1875][ERROR  ] : Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001B60A7E52B0>
+[02-Dec-26 16:36:16][asyncio->base_events     :1875][ERROR  ] : Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001B60A86B0C0>, 265973.7793378)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001B60A7E5400>
