@@ -1,7 +1,7 @@
 export default function renderNavbar(page) {
   return `
     <a class="brand ${page === "home" ? "active" : ""}"
-       href="index.html">Draft Assistant</a>
+       href="index.html">LeagueDrafter</a>
 
     <nav>
       <a class="${page === "teams" ? "active" : ""}"

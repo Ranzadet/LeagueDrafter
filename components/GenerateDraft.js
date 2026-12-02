@@ -22,14 +22,12 @@ export default function renderGenerateDraft() {
 
         <select id="draft-style" name="style" required>
           <option value="">Select drafting style</option>
-          <option>Balanced</option>
           <option>Comfort Picks</option>
           <option>Dive Composition</option>
-          <option>Early Game</option>
           <option>Scaling</option>
-          <option>Teamfight</option>
+          <option>Front-to-Back</option>
           <option>Pick / Skirmish</option>
-          <option>Poke / Siege</option>
+          <option>Poke</option>
           <option>Split Push</option>
         </select>
 

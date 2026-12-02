@@ -73,3 +73,18 @@ client_session: <aiohttp.client.ClientSession object at 0x000001B60A7E52B0>
 [02-Dec-26 16:36:16][asyncio->base_events     :1875][ERROR  ] : Unclosed connector
 connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001B60A86B0C0>, 265973.7793378)])']
 connector: <aiohttp.connector.TCPConnector object at 0x000001B60A7E5400>
+[02-Dec-26 17:11:50][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 17:11:50][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Koala#fur' in region 'NA'
+[02-Dec-26 17:11:50][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 17:11:50][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Koala%23fur&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 17:11:51][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 17:11:51][OPGG.py->opgg            : 299][INFO   ] : Fetching profiles for 1 summoners...
+[02-Dec-26 17:11:51][OPGG.py->opgg            : 448][INFO   ] : Fetching profiles for 1 summoner results
+[02-Dec-26 17:11:51][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 9CtDdH7E7luf6c_SEU0kgTaHq8RKLOmdVXyPFqDWuvooxRb6 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/9CtDdH7E7luf6c_SEU0kgTaHq8RKLOmdVXyPFqDWuvooxRb6/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 17:11:51][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 6602)
+[02-Dec-26 17:11:51][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 17:11:51][asyncio->base_events     :1875][ERROR  ] : Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000023A989392B0>
+[02-Dec-26 17:11:51][asyncio->base_events     :1875][ERROR  ] : Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000023A989BB0C0>, 268108.7826324)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000023A98939400>
