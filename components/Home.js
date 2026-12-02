@@ -1,22 +1,21 @@
-export default function renderHome() {
+export default async function renderHome() {
   document.querySelector("main").outerHTML = `
     <main class="home page">
-      <h1> LeagueDrafter </h1>
+
+      <h1>LeagueDrafter</h1>
 
       <section class="updates">
-        <h2>Recent Updates</h2>
 
-        <div class="update-placeholder" aria-label="Patch updates placeholder">
-          <div></div>
-          <div></div>
-          <div></div>
-        </div>
+        <h2>Latest Updates</h2>
 
-        <a class="patch-link"
-           href="https://www.leagueoflegends.com/en-us/news/tags/patch-notes/">
-          League of Legends Patch Notes ↗
-        </a>
+        <iframe
+          id="patch-window"
+          title="League of Legends Patch Notes"
+          src="https://www.leagueoflegends.com/en-us/news/tags/patch-notes/">
+        </iframe>
+
       </section>
+
     </main>
   `;
 }
