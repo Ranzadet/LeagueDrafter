@@ -144,7 +144,6 @@ async def fetch_opponents(link):
 
     return opponents
 
-
 def get_opponents(link):
     return asyncio.run(
         asyncio.wait_for(fetch_opponents(link), timeout=60)

@@ -17,7 +17,7 @@ export default function renderTeamProfile() {
         <div id="team-tabs" class="team-tabs" aria-label="Teams"></div>
 
         <button id="manage-team" type="button">
-          Add / Change Team
+          Add Team
         </button>
       </div>
 
@@ -25,23 +25,13 @@ export default function renderTeamProfile() {
 
       <div id="player-list" class="player-list"></div>
 
-      <button id="add-player" class="primary" type="button">
-        + Add Player
-      </button>
     </main>
 
     <dialog id="team-dialog">
       <form id="team-form">
-        <h2>Add / Change Team</h2>
+        <h2>Add Team</h2>
 
-        <label for="existing-team">Select existing team</label>
-        <select id="existing-team"></select>
 
-        <button id="switch-team" type="button">
-          Change Team
-        </button>
-
-        <hr>
 
         <label for="new-team">New team name</label>
         <input id="new-team"
@@ -190,10 +180,7 @@ export default function renderTeamProfile() {
       card.append(details, table);
       $("player-list").append(card);
     });
-
-    $("add-player").disabled =
-      selectedTeam.players.length >= roles.length;
-  }
+}
 
   function addChampionRow(champion = {}) {
     const row = make("div", "", "champion-input");
@@ -262,23 +249,10 @@ export default function renderTeamProfile() {
     playerDialog.showModal();
   }
 
-  $("manage-team").addEventListener("click", () => {
+ $("manage-team").addEventListener("click", () => {
     $("team-form").reset();
-
-    fillSelect(
-      $("existing-team"),
-      teams.map(t => [t.id, t.name])
-    );
-
-    $("existing-team").value = selectedTeam.id;
-
     teamDialog.showModal();
-  });
-
-  $("switch-team").addEventListener("click", () => {
-    selectTeam($("existing-team").value);
-    teamDialog.close();
-  });
+});
 
   $("team-form").addEventListener("submit", event => {
     event.preventDefault();
@@ -301,9 +275,7 @@ export default function renderTeamProfile() {
     teamDialog.close();
   });
 
-  $("add-player").addEventListener("click", () => {
-    openPlayer(null);
-  });
+
 
   $("add-champion").addEventListener("click", () => {
     addChampionRow();

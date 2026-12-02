@@ -207,7 +207,6 @@ export default function renderDraftResult() {
 }
 
 
-
 async function fetchOpponents() {
   const link = params.get("opponent");
 
