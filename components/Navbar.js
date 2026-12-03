@@ -1,12 +1,9 @@
 export default function renderNavbar(page) {
   return `
     <a class="brand ${page === "home" ? "active" : ""}"
-       href="index.html">
-       LeagueDrafter
-    </a>
+       href="index.html">LeagueDrafter</a>
 
     <nav>
-
       <a class="${page === "teams" ? "active" : ""}"
          href="index.html?page=teams">
          Create Team Profile
@@ -16,12 +13,5 @@ export default function renderNavbar(page) {
          href="index.html?page=generate">
          Generate Drafts
       </a>
-
-      <a class="${page === "viewteam" ? "active" : ""}"
-         href="index.html?page=viewteam">
-         View Team
-      </a>
-
-    </nav>
-  `;
+    </nav>`;
 }
