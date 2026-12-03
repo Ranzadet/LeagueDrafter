@@ -350,3 +350,235 @@ connector: <aiohttp.connector.TCPConnector object at 0x0000023A98939400>
 [02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /components/Storage.js HTTP/1.1" 304 -
 [02-Dec-26 20:37:47][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:47] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
 [02-Dec-26 20:37:47][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:47] "GET /styles.css HTTP/1.1" 304 -
+[02-Dec-26 21:50:58][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:50:59][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 21:50:59][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'GOD KING LUIGI#Udem' in region 'NA'
+[02-Dec-26 21:50:59][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 21:50:59][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=GOD KING LUIGI%23Udem&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:50:59][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 21:50:59][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 21:50:59][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] GOD KING LUIGI #Udem      | Level: 731  [Summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0]
+[02-Dec-26 21:50:59][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:50:59][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8441)
+[02-Dec-26 21:50:59][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 21:50:59][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Sakurajima#\u685c\u9ebb\u8863' in region 'NA'
+[02-Dec-26 21:50:59][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 21:50:59][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Sakurajima%23\u685c\u9ebb\u8863&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:51:00][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 21:51:00][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 21:51:00][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Sakurajima #\u685c\u9ebb\u8863      | Level: 539  [Summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ]
+[02-Dec-26 21:51:00][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/-SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:51:00][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10644)
+[02-Dec-26 21:51:00][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Chaedfast#UdeM' in region 'NA'
+[02-Dec-26 21:51:00][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 21:51:00][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Chaedfast%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:51:01][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 21:51:01][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 21:51:01][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Chaedfast #UdeM      | Level: 644  [Summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA]
+[02-Dec-26 21:51:01][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:51:01][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10885)
+[02-Dec-26 21:51:01][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Baggie#UdeM' in region 'NA'
+[02-Dec-26 21:51:01][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 21:51:01][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Baggie%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:51:02][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 21:51:02][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 21:51:02][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Baggie #UdeM         | Level: 1036 [Summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4]
+[02-Dec-26 21:51:02][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:51:02][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12999)
+[02-Dec-26 21:51:02][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Skamandrios#UdeM' in region 'NA'
+[02-Dec-26 21:51:02][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 21:51:02][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Skamandrios%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:51:02][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 21:51:02][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 21:51:02][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Skamandrios #UdeM    | Level: 966  [Summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI]
+[02-Dec-26 21:51:02][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 21:51:03][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12216)
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "GET /index.html?page=draft&team=1&style=Dive+Composition&side=blue HTTP/1.1" 200 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 21:51:03][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 21:51:03] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:16][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:16][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 22:03:16][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'GOD KING LUIGI#Udem' in region 'NA'
+[02-Dec-26 22:03:16][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:03:16][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=GOD KING LUIGI%23Udem&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:17][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:03:17][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:03:17][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] GOD KING LUIGI #Udem      | Level: 731  [Summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0]
+[02-Dec-26 22:03:17][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:17][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8441)
+[02-Dec-26 22:03:17][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 22:03:17][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Sakurajima#\u685c\u9ebb\u8863' in region 'NA'
+[02-Dec-26 22:03:17][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:03:17][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Sakurajima%23\u685c\u9ebb\u8863&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:17][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:03:17][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:03:17][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Sakurajima #\u685c\u9ebb\u8863      | Level: 539  [Summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ]
+[02-Dec-26 22:03:17][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/-SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:18][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10644)
+[02-Dec-26 22:03:18][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Chaedfast#UdeM' in region 'NA'
+[02-Dec-26 22:03:18][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:03:18][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Chaedfast%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:18][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:03:18][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:03:18][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Chaedfast #UdeM      | Level: 644  [Summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA]
+[02-Dec-26 22:03:18][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:19][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10885)
+[02-Dec-26 22:03:19][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Baggie#UdeM' in region 'NA'
+[02-Dec-26 22:03:19][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:03:19][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Baggie%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:19][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:03:19][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:03:19][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Baggie #UdeM         | Level: 1036 [Summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4]
+[02-Dec-26 22:03:19][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:19][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12999)
+[02-Dec-26 22:03:19][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Skamandrios#UdeM' in region 'NA'
+[02-Dec-26 22:03:19][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:03:19][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Skamandrios%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:20][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:03:20][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:03:20][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Skamandrios #UdeM    | Level: 966  [Summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI]
+[02-Dec-26 22:03:20][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:03:20][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12210)
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /index.html?page=draft&team=1&style=Dive+Composition&side=blue HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:20][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:20] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:03:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[02-Dec-26 22:03:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:03:36] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:01] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:23][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:23][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 22:08:23][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'GOD KING LUIGI#Udem' in region 'NA'
+[02-Dec-26 22:08:23][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:08:23][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=GOD KING LUIGI%23Udem&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:23][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:08:23][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:08:23][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] GOD KING LUIGI #Udem      | Level: 731  [Summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0]
+[02-Dec-26 22:08:23][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:23][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8441)
+[02-Dec-26 22:08:23][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 22:08:23][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Sakurajima#\u685c\u9ebb\u8863' in region 'NA'
+[02-Dec-26 22:08:23][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:08:23][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Sakurajima%23\u685c\u9ebb\u8863&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:24][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:08:24][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:08:24][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Sakurajima #\u685c\u9ebb\u8863      | Level: 539  [Summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ]
+[02-Dec-26 22:08:24][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/-SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:24][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10644)
+[02-Dec-26 22:08:24][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Chaedfast#UdeM' in region 'NA'
+[02-Dec-26 22:08:24][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:08:24][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Chaedfast%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:25][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:08:25][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:08:25][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Chaedfast #UdeM      | Level: 644  [Summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA]
+[02-Dec-26 22:08:25][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:25][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10885)
+[02-Dec-26 22:08:25][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Baggie#UdeM' in region 'NA'
+[02-Dec-26 22:08:25][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:08:25][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Baggie%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:26][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:08:26][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:08:26][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Baggie #UdeM         | Level: 1036 [Summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4]
+[02-Dec-26 22:08:26][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:26][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12999)
+[02-Dec-26 22:08:26][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Skamandrios#UdeM' in region 'NA'
+[02-Dec-26 22:08:26][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:08:26][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Skamandrios%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:26][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:08:26][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:08:26][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Skamandrios #UdeM    | Level: 966  [Summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI]
+[02-Dec-26 22:08:26][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:08:27][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12210)
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /index.html?page=draft&team=1&style=Dive+Composition&side=blue HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:27] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:08:31][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:31] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[02-Dec-26 22:08:32][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:08:32] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:11:07][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:11:07] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[02-Dec-26 22:13:53][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:53][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 22:13:53][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'GOD KING LUIGI#Udem' in region 'NA'
+[02-Dec-26 22:13:53][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:13:53][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=GOD KING LUIGI%23Udem&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:54][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:13:54][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:13:54][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] GOD KING LUIGI #Udem      | Level: 731  [Summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0]
+[02-Dec-26 22:13:54][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:54][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8441)
+[02-Dec-26 22:13:54][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 22:13:54][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Sakurajima#\u685c\u9ebb\u8863' in region 'NA'
+[02-Dec-26 22:13:54][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:13:54][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Sakurajima%23\u685c\u9ebb\u8863&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:54][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:13:54][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:13:54][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Sakurajima #\u685c\u9ebb\u8863      | Level: 539  [Summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ]
+[02-Dec-26 22:13:54][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/-SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:55][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10644)
+[02-Dec-26 22:13:55][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Chaedfast#UdeM' in region 'NA'
+[02-Dec-26 22:13:55][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:13:55][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Chaedfast%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:55][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:13:55][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:13:55][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Chaedfast #UdeM      | Level: 644  [Summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA]
+[02-Dec-26 22:13:55][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:56][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10885)
+[02-Dec-26 22:13:56][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Baggie#UdeM' in region 'NA'
+[02-Dec-26 22:13:56][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:13:56][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Baggie%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:56][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:13:56][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:13:56][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Baggie #UdeM         | Level: 1036 [Summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4]
+[02-Dec-26 22:13:56][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:57][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12999)
+[02-Dec-26 22:13:57][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Skamandrios#UdeM' in region 'NA'
+[02-Dec-26 22:13:57][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:13:57][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Skamandrios%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:57][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:13:57][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:13:57][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Skamandrios #UdeM    | Level: 966  [Summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI]
+[02-Dec-26 22:13:57][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:13:57][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12210)
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /index.html?page=draft&team=1&style=Dive+Composition&side=blue HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:13:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:13:57] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:14:01][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:14:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[02-Dec-26 22:14:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:14:02] "[36mGET /styles.css HTTP/1.1[0m" 304 -

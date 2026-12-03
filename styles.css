@@ -144,3 +144,78 @@ dialog::backdrop { background: #000b; }
 .player-card {
   align-items: start;
 }
+
+
+
+
+.view-team {
+  width: 95%;
+  max-width: 1600px;
+}
+
+#team-search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#search-team {
+  white-space: nowrap;
+}
+
+#team-results {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(200px, 1fr));
+  gap: 10px;
+  overflow-x: auto;
+}
+
+.team-member {
+  background: #1a1a1a;
+  border: 1px solid #444;
+  border-radius: 5px;
+  padding: 12px;
+}
+
+.member-profile {
+  text-align: center;
+  border-bottom: 1px solid #444;
+  padding: 15px 0;
+}
+
+.member-profile h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.member-rank {
+  color: #91b5f5;
+  font-size: 18px;
+}
+
+.member-champions {
+  width: 100%;
+  font-size: 14px;
+}
+
+.member-champions th,
+.member-champions td {
+  padding: 12px 4px;
+}
+
+.member-champions th:first-child {
+  width: 50%;
+}
+
+.member-champions th:not(:first-child),
+.member-champions td:not(:first-child) {
+  text-align: right;
+}
+
+.positive-wr {
+  color: #66cc99;
+}
+
+.negative-wr {
+  color: #ff6666;
+}
