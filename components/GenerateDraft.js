@@ -8,7 +8,7 @@ export default function renderGenerateDraft() {
       <form id="draft-form" class="draft-form">
 
         <label for="draft-team">Select Team</label>
-        <select id="draft-team" name="team" required></select>
+        <select id="draft-team" required></select>
 
         <label for="opponent-link">
           Enter Opponent OP.GG Link
@@ -16,11 +16,12 @@ export default function renderGenerateDraft() {
 
         <input type="url"
                id="opponent-link"
-               placeholder="https://op.gg/...">
+               placeholder="https://op.gg/..."
+               required>
 
         <label for="draft-style">Drafting Style</label>
 
-        <select id="draft-style" name="style" required>
+        <select id="draft-style" required>
           <option value="">Select drafting style</option>
           <option>Comfort Picks</option>
           <option>Dive Composition</option>
@@ -33,7 +34,7 @@ export default function renderGenerateDraft() {
 
         <label for="draft-side">Side Selection</label>
 
-        <select id="draft-side" name="side" required>
+        <select id="draft-side" required>
           <option value="">Select side</option>
           <option value="blue">Blue Side</option>
           <option value="red">Red Side</option>
@@ -43,9 +44,6 @@ export default function renderGenerateDraft() {
           Generate
         </button>
 
-        <p class="muted">
-          Frontend preview only — no live data or draft algorithm connected.
-        </p>
       </form>
     </main>
   `;
@@ -66,6 +64,7 @@ export default function renderGenerateDraft() {
     const params = new URLSearchParams({
       page: "draft",
       team: $("draft-team").value,
+      opponent: $("opponent-link").value.trim(),
       style: $("draft-style").value,
       side: $("draft-side").value
     });

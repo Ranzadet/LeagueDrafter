@@ -1,4 +1,5 @@
 import { $, make, loadTeams } from "./Storage.js";
+import { renderPlayer } from "./ViewTeam.js";
 
 export default function renderDraftResult() {
   document.querySelector("main").outerHTML = `
@@ -6,20 +7,20 @@ export default function renderDraftResult() {
 
       <h1>Draft Preview</h1>
 
-      <p class="muted" id="draft-context">
-        Empty draft layout
-      </p>
+      <p class="muted" id="draft-context"></p>
 
-      <p id="draft-message" class="error" role="alert"></p>
+      <p id="opponent-status"></p>
+
+      <p id="draft-message" class="error"></p>
 
       <div id="draft-board" class="draft-board">
 
-        <section class="draft-side blue" id="blue-side">
+        <section class="draft-side blue">
           <h2 id="blue-title">Blue Side</h2>
           <div id="blue-slots"></div>
         </section>
 
-        <section class="draft-side red" id="red-side">
+        <section class="draft-side red">
           <h2 id="red-title">Red Side</h2>
           <div id="red-slots"></div>
         </section>
@@ -42,9 +43,13 @@ export default function renderDraftResult() {
 
       </div>
 
-      <p class="muted center">
-        This preview is temporary. No draft is saved.
-      </p>
+      <section id="opponent-info">
+
+        <h2>Opponent Analysis</h2>
+
+        <div id="team-results"></div>
+
+      </section>
 
     </main>
   `;
@@ -69,7 +74,8 @@ export default function renderDraftResult() {
     "Red Side — " + (side === "red" ? teamName : "Opponent");
 
   $("draft-context").textContent =
-    (params.get("style") || "Draft") + " · Frontend preview only";
+    (params.get("style") || "Draft") +
+    " · Opponent picks based on champion frequency";
 
   const slots = {
     blue: {},
@@ -131,14 +137,8 @@ export default function renderDraftResult() {
             input.value = slots[s][key];
             input.placeholder = "Champion";
             input.maxLength = 60;
-
             input.dataset.side = s;
             input.dataset.slot = key;
-
-            input.setAttribute(
-              "aria-label",
-              s + " " + label
-            );
 
             slot.append(input);
 
@@ -165,6 +165,7 @@ export default function renderDraftResult() {
     $("cancel-edit").hidden = !editing;
   }
 
+
   $("edit-draft").addEventListener("click", () => {
     if (editing) {
       const inputs = [
@@ -172,12 +173,12 @@ export default function renderDraftResult() {
       ];
 
       const names = inputs
-        .map(i => i.value.trim().toLowerCase())
+        .map(input => input.value.trim().toLowerCase())
         .filter(Boolean);
 
       if (new Set(names).size !== names.length) {
         $("draft-message").textContent =
-          "A champion cannot occupy more than one pick or ban slot.";
+          "A champion cannot be picked or banned twice.";
 
         return;
       }
@@ -195,6 +196,7 @@ export default function renderDraftResult() {
     renderDraft();
   });
 
+
   $("cancel-edit").addEventListener("click", () => {
     editing = false;
 
@@ -203,118 +205,72 @@ export default function renderDraftResult() {
     renderDraft();
   });
 
-  renderDraft();
-}
 
+  async function fetchOpponents() {
+    const link = params.get("opponent");
 
-async function fetchOpponents() {
-  const link = params.get("opponent");
+    if (!link) {
+      $("opponent-status").textContent =
+        "No opponent link provided.";
 
-  if (!link) {
-    $("opponent-status").textContent =
-      "No opponent link provided.";
-    return;
-  }
-
-  $("opponent-status").textContent =
-    "Retrieving opponent information...";
-
-  try {
-    const response = await fetch("/api/opponents", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify({ link })
-    });
-
-    const data = await response.json();
-
-    if (!response.ok) {
-      throw new Error(data.error);
+      return;
     }
 
     $("opponent-status").textContent =
-      "Data provided by OP.GG";
+      "Retrieving opponent information...";
 
-    const container = $("opponent-players");
+    $("edit-draft").disabled = true;
 
-    container.replaceChildren();
-
-    data.players.forEach(player => {
-      const card = make("article", "", "player-card");
-      const details = make("div");
-
-      if (player.error) {
-        card.append(
-          make("h3", player.game_name),
-          make("p", player.error)
-        );
-
-        container.append(card);
-        return;
-      }
-
-      let rank = "Unranked / Unavailable";
-
-      if (player.solo_rank) {
-        const tier = player.solo_rank.tier;
-        const division = player.solo_rank.division;
-
-        if (["MASTER", "GRANDMASTER", "CHALLENGER"]
-            .includes(tier.toUpperCase())) {
-          rank = tier;
-        } else {
-          rank = tier + " " + (division ?? "");
-        }
-      }
-
-      details.append(
-        make("h3", player.game_name + "#" + player.tagline),
-        make("p", "Solo Rank: " + rank)
-      );
-
-      const table = make("table");
-      const header = table.createTHead().insertRow();
-
-      header.append(
-        make("th", "Champion"),
-        make("th", "Games Played")
-      );
-
-      const tbody = table.createTBody();
-
-      player.most_champions.forEach(champion => {
-        const row = tbody.insertRow();
-
-        row.append(
-          make("td", champion.name),
-          make("td", String(champion.play ?? "—"))
-        );
+    try {
+      const response = await fetch("/api/opponents", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ link })
       });
 
-      details.append(
-        make(
-          "p",
-          "Champion queue: " +
-          (player.champion_game_type || "Unknown"),
-          "muted"
-        )
-      );
+      const data = await response.json();
 
-      if (!player.most_champions.length) {
-        details.append(
-          make("p", "No champion statistics available.")
-        );
+      if (!response.ok) {
+        throw new Error(data.error);
       }
 
-      card.append(details, table);
-      container.append(card);
-    });
+      const opponents = data.players;
 
-    console.log(data.players);
+      const opponentSide =
+        side === "blue" ? "red" : "blue";
 
-  } catch (error) {
-    $("opponent-status").textContent = error.message;
+      opponents.slice(0, 5).forEach((player, index) => {
+        slots[opponentSide]["pick" + (index + 1)] =
+          player.selected_champion || "";
+      });
+
+      renderDraft();
+
+      const results = $("team-results");
+
+      results.replaceChildren();
+
+      opponents.forEach(player => {
+        results.append(renderPlayer(player));
+      });
+
+      const count = opponents.filter(
+        player => player.selected_champion
+      ).length;
+
+      $("opponent-status").textContent =
+        `Generated ${count}/5 opponent picks — OP.GG`;
+
+    } catch (error) {
+      $("opponent-status").textContent = error.message;
+
+    } finally {
+      $("edit-draft").disabled = false;
+    }
   }
+
+  renderDraft();
+  fetchOpponents();
 }
