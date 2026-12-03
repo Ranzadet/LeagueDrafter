@@ -16,6 +16,8 @@ export default function renderGenerateDraft() {
 
         <input type="url"
                id="opponent-link"
+               name="opponent"
+               required
                placeholder="https://op.gg/...">
 
         <label for="draft-style">Drafting Style</label>
@@ -43,9 +45,7 @@ export default function renderGenerateDraft() {
           Generate
         </button>
 
-        <p class="muted">
-          Frontend preview only — no live data or draft algorithm connected.
-        </p>
+        <p id="generate-status" class="muted" role="status" aria-live="polite"></p>
       </form>
     </main>
   `;
@@ -60,16 +60,60 @@ export default function renderGenerateDraft() {
     ]
   );
 
-  $("draft-form").addEventListener("submit", event => {
+  $("draft-form").addEventListener("submit", async event => {
     event.preventDefault();
 
-    const params = new URLSearchParams({
-      page: "draft",
-      team: $("draft-team").value,
-      style: $("draft-style").value,
-      side: $("draft-side").value
-    });
+    const button = $("draft-form").querySelector(
+      'button[type="submit"]'
+    );
+    const status = $("generate-status");
 
-    location.href = "index.html?" + params.toString();
+    button.disabled = true;
+    status.textContent = "Retrieving opponent information...";
+
+    try {
+      const response = await fetch("/api/opponents", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          link: $("opponent-link").value.trim()
+        })
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        const message = data && typeof data.error === "string"
+          ? data.error
+          : "Unable to retrieve OP.GG data.";
+
+        throw new Error(message);
+      }
+
+      if (!data || !Array.isArray(data.players)) {
+        throw new Error("The server returned invalid opponent data.");
+      }
+
+      localStorage.setItem(
+        "draft-assistant-opponent-data",
+        JSON.stringify(data)
+      );
+
+      const params = new URLSearchParams({
+        page: "draft",
+        team: $("draft-team").value,
+        style: $("draft-style").value,
+        side: $("draft-side").value
+      });
+
+      location.href = "index.html?" + params.toString();
+    } catch (error) {
+      status.textContent = error instanceof Error
+        ? error.message
+        : "Unable to retrieve OP.GG data.";
+      button.disabled = false;
+    }
   });
 }

@@ -2,4 +2,7 @@
 Draft planning tool for League of Legends
 5v5 Competitive Format
 
-In order to launch the website. Run app.py. It will create a local website to access. Most of information are local for now. 
+Run `python test.py` from the project directory, then open
+`http://127.0.0.1:8000` in your browser. The local Flask server handles
+OP.GG lookups; opponent results are saved in browser localStorage under
+`draft-assistant-opponent-data`.

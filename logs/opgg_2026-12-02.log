@@ -88,3 +88,265 @@ client_session: <aiohttp.client.ClientSession object at 0x0000023A989392B0>
 [02-Dec-26 17:11:51][asyncio->base_events     :1875][ERROR  ] : Unclosed connector
 connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000023A989BB0C0>, 268108.7826324)])']
 connector: <aiohttp.connector.TCPConnector object at 0x0000023A98939400>
+[02-Dec-26 19:59:07][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:07][OPGG.py->cacher          : 254][INFO   ] : Champion cache expired for lang=en_US. Skipping cached data.
+[02-Dec-26 19:59:07][OPGG.py->utils           : 626][INFO   ] : Request to OPGG API was successful (Content Length: 3789692)
+[02-Dec-26 19:59:08][OPGG.py->opgg            : 784][INFO   ] : Got 261 champions
+[02-Dec-26 19:59:08][OPGG.py->opgg            : 789][INFO   ] : Champion response size differs from cached count (261 vs 0). Rebuilding cache...
+[02-Dec-26 19:59:08][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Husbando#Wifey' in region 'NA'
+[02-Dec-26 19:59:08][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 19:59:08][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Husbando%23Wifey&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:08][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 19:59:08][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 19:59:08][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Husbando #Wifey           | Level: 158  [Summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw]
+[02-Dec-26 19:59:08][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:08][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7370)
+[02-Dec-26 19:59:08][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 19:59:08][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'incelwarrior67#chud' in region 'NA'
+[02-Dec-26 19:59:08][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 19:59:08][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=incelwarrior67%23chud&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:09][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 19:59:09][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 19:59:09][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] incelwarrior67 #chud      | Level: 487  [Summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA]
+[02-Dec-26 19:59:09][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:09][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8500)
+[02-Dec-26 19:59:09][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Goruk#1864' in region 'NA'
+[02-Dec-26 19:59:09][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 19:59:09][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Goruk%231864&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:10][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 19:59:10][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 19:59:10][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Goruk #1864               | Level: 302  [Summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ]
+[02-Dec-26 19:59:10][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:10][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7483)
+[02-Dec-26 19:59:10][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Ranzadet#NA1' in region 'NA'
+[02-Dec-26 19:59:10][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 19:59:10][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Ranzadet%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:10][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 19:59:10][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 19:59:10][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Ranzadet #NA1             | Level: 733  [Summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c]
+[02-Dec-26 19:59:10][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:11][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10587)
+[02-Dec-26 19:59:11][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Asteroo#40k' in region 'NA'
+[02-Dec-26 19:59:11][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 19:59:11][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Asteroo%2340k&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:11][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 19:59:11][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 19:59:11][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Asteroo #40k              | Level: 766  [Summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k]
+[02-Dec-26 19:59:11][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 19:59:11][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 9777)
+[02-Dec-26 20:00:14][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:14][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 20:00:14][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Husbando#Wifey' in region 'NA'
+[02-Dec-26 20:00:14][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:00:14][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Husbando%23Wifey&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:14][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:00:14][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:00:14][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Husbando #Wifey           | Level: 158  [Summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw]
+[02-Dec-26 20:00:14][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:14][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7370)
+[02-Dec-26 20:00:14][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 20:00:14][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'incelwarrior67#chud' in region 'NA'
+[02-Dec-26 20:00:14][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:00:14][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=incelwarrior67%23chud&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:15][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:00:15][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:00:15][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] incelwarrior67 #chud      | Level: 487  [Summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA]
+[02-Dec-26 20:00:15][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:15][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8500)
+[02-Dec-26 20:00:15][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Goruk#1864' in region 'NA'
+[02-Dec-26 20:00:15][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:00:15][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Goruk%231864&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:16][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:00:16][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:00:16][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Goruk #1864               | Level: 302  [Summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ]
+[02-Dec-26 20:00:16][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:16][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7483)
+[02-Dec-26 20:00:16][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Ranzadet#NA1' in region 'NA'
+[02-Dec-26 20:00:16][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:00:16][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Ranzadet%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:16][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:00:16][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:00:16][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Ranzadet #NA1             | Level: 733  [Summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c]
+[02-Dec-26 20:00:16][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:17][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10587)
+[02-Dec-26 20:00:17][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Asteroo#40k' in region 'NA'
+[02-Dec-26 20:00:17][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:00:17][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Asteroo%2340k&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:17][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:00:17][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:00:17][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Asteroo #40k              | Level: 766  [Summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k]
+[02-Dec-26 20:00:17][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:00:17][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 9777)
+[02-Dec-26 20:28:36][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:36][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 20:28:36][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Husbando#Wifey' in region 'NA'
+[02-Dec-26 20:28:36][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:28:36][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Husbando%23Wifey&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:36][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:28:36][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:28:36][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Husbando #Wifey           | Level: 158  [Summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw]
+[02-Dec-26 20:28:36][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:36][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7370)
+[02-Dec-26 20:28:36][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 20:28:36][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'incelwarrior67#chud' in region 'NA'
+[02-Dec-26 20:28:36][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:28:36][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=incelwarrior67%23chud&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:37][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:28:37][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:28:37][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] incelwarrior67 #chud      | Level: 487  [Summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA]
+[02-Dec-26 20:28:37][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:37][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8500)
+[02-Dec-26 20:28:37][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Goruk#1864' in region 'NA'
+[02-Dec-26 20:28:37][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:28:37][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Goruk%231864&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:37][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:28:37][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:28:37][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Goruk #1864               | Level: 302  [Summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ]
+[02-Dec-26 20:28:37][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:38][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7483)
+[02-Dec-26 20:28:38][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Ranzadet#NA1' in region 'NA'
+[02-Dec-26 20:28:38][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:28:38][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Ranzadet%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:38][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:28:38][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:28:38][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Ranzadet #NA1             | Level: 733  [Summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c]
+[02-Dec-26 20:28:38][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:39][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10587)
+[02-Dec-26 20:28:39][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Asteroo#40k' in region 'NA'
+[02-Dec-26 20:28:39][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:28:39][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Asteroo%2340k&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:39][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:28:39][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:28:39][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Asteroo #40k              | Level: 766  [Summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k]
+[02-Dec-26 20:28:39][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:40][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 9777)
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /index.html?page=draft&team=1&style=Comfort+Picks&side=blue HTTP/1.1" 200 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /styles.css HTTP/1.1" 304 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /main.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /components/Navbar.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /components/Home.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /components/TeamProfile.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /components/GenerateDraft.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /components/DraftResult.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:40] "GET /components/Storage.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /index.html?page=generate HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /styles.css HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /main.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /components/Navbar.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /components/Home.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /components/TeamProfile.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /components/GenerateDraft.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /components/DraftResult.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:28:48] "GET /components/Storage.js HTTP/1.1" 304 -
+[02-Dec-26 20:28:59][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:59][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 20:28:59][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Husbando#Wifey' in region 'NA'
+[02-Dec-26 20:28:59][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:28:59][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Husbando%23Wifey&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:59][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:28:59][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:28:59][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Husbando #Wifey           | Level: 158  [Summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw]
+[02-Dec-26 20:28:59][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:28:59][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7370)
+[02-Dec-26 20:28:59][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 20:28:59][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'incelwarrior67#chud' in region 'NA'
+[02-Dec-26 20:28:59][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:28:59][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=incelwarrior67%23chud&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:29:00][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:29:00][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:29:00][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] incelwarrior67 #chud      | Level: 487  [Summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA]
+[02-Dec-26 20:29:00][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:29:00][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8500)
+[02-Dec-26 20:29:00][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Goruk#1864' in region 'NA'
+[02-Dec-26 20:29:00][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:29:00][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Goruk%231864&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:29:01][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:29:01][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:29:01][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Goruk #1864               | Level: 302  [Summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ]
+[02-Dec-26 20:29:01][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:29:01][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7483)
+[02-Dec-26 20:29:01][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Ranzadet#NA1' in region 'NA'
+[02-Dec-26 20:29:01][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:29:01][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Ranzadet%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:29:01][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:29:01][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:29:01][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Ranzadet #NA1             | Level: 733  [Summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c]
+[02-Dec-26 20:29:01][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:29:01][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10587)
+[02-Dec-26 20:29:01][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Asteroo#40k' in region 'NA'
+[02-Dec-26 20:29:01][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:29:01][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Asteroo%2340k&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:29:02][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:29:02][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:29:02][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Asteroo #40k              | Level: 766  [Summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k]
+[02-Dec-26 20:29:02][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 20:29:02][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 9777)
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /index.html?page=draft&team=1&style=Scaling&side=blue HTTP/1.1" 200 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /styles.css HTTP/1.1" 304 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /main.js HTTP/1.1" 304 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /components/Navbar.js HTTP/1.1" 304 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /components/Home.js HTTP/1.1" 304 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /components/TeamProfile.js HTTP/1.1" 304 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /components/GenerateDraft.js HTTP/1.1" 304 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /components/DraftResult.js HTTP/1.1" 304 -
+[02-Dec-26 20:29:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:02] "GET /components/Storage.js HTTP/1.1" 304 -
+[02-Dec-26 20:29:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:08] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+[02-Dec-26 20:29:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:29:08] "GET /styles.css HTTP/1.1" 304 -
+[02-Dec-26 20:36:46][werkzeug->_internal       :  97][INFO   ] :  * Detected change in 'C:\\Users\\benen\\Desktop\\CompSci\\School\\WebDev\\LeagueDrafter\\opggtest.py', reloading
+[02-Dec-26 20:37:41][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:41][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 20:37:41][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Husbando#Wifey' in region 'NA'
+[02-Dec-26 20:37:41][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:37:41][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Husbando%23Wifey&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:41][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:37:41][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:37:41][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Husbando #Wifey           | Level: 158  [Summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw]
+[02-Dec-26 20:37:41][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/zDyj7x__GGTvTFnYyS_s3dzRBYytF1eA7fjbvppf4afu3lw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:42][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7370)
+[02-Dec-26 20:37:42][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 20:37:42][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'incelwarrior67#chud' in region 'NA'
+[02-Dec-26 20:37:42][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:37:42][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=incelwarrior67%23chud&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:42][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:37:42][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:37:42][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] incelwarrior67 #chud      | Level: 487  [Summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA]
+[02-Dec-26 20:37:42][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/Diax_Bn-dIwRhwGzNMhqAN0xtqPvQqNl6_HcWSIL19-0dSyxpJN_on9FJA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:43][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8500)
+[02-Dec-26 20:37:43][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Goruk#1864' in region 'NA'
+[02-Dec-26 20:37:43][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:37:43][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Goruk%231864&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:43][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:37:43][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:37:43][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Goruk #1864               | Level: 302  [Summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ]
+[02-Dec-26 20:37:43][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/D5ExeMSO1d2s3MJDnynwSXvn4aw6eF2B668-pM_m3OM6enQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:43][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7483)
+[02-Dec-26 20:37:43][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Ranzadet#NA1' in region 'NA'
+[02-Dec-26 20:37:43][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:37:43][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Ranzadet%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:43][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:37:43][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:37:43][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Ranzadet #NA1             | Level: 733  [Summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c]
+[02-Dec-26 20:37:43][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/kWeHEALBxoKrLZFJ7EL6brvpkb4wK4lZVrcXckOPEmPe15c/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:44][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10587)
+[02-Dec-26 20:37:44][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Asteroo#40k' in region 'NA'
+[02-Dec-26 20:37:44][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 20:37:44][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Asteroo%2340k&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:44][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 20:37:44][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 20:37:44][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Asteroo #40k              | Level: 766  [Summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k]
+[02-Dec-26 20:37:44][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/BEgpqUKClCtvIoGPZEDZX8U4J6ZVzvAa79AcNfYn1Pe4dc-k/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Mobile Safari/537.36'})
+[02-Dec-26 20:37:45][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 9777)
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /index.html?page=draft&team=1&style=Scaling&side=blue HTTP/1.1" 304 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /styles.css HTTP/1.1" 304 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /main.js HTTP/1.1" 304 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /components/Navbar.js HTTP/1.1" 304 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /components/Home.js HTTP/1.1" 304 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /components/TeamProfile.js HTTP/1.1" 304 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /components/GenerateDraft.js HTTP/1.1" 304 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /components/DraftResult.js HTTP/1.1" 304 -
+[02-Dec-26 20:37:45][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:45] "GET /components/Storage.js HTTP/1.1" 304 -
+[02-Dec-26 20:37:47][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:47] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+[02-Dec-26 20:37:47][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 20:37:47] "GET /styles.css HTTP/1.1" 304 -
