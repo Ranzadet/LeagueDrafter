@@ -798,3 +798,386 @@ connector: <aiohttp.connector.TCPConnector object at 0x0000023A98939400>
 [02-Dec-26 22:37:09][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:37:09] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
 [02-Dec-26 22:37:09][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:37:09] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
 [02-Dec-26 22:37:09][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:37:09] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET / HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:44:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:44:30] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:38][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:38] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:38][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:38] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:38][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:38] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:39] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:39] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:39] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:39] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:39] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:39] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:39] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /index.html?page=viewteam HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:40] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:41] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:42][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:42] "[36mGET /index.html?page=viewteam HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:42][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:42] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:43][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:43] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:43][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:43] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:43][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:43] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:43][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:43] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:43][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:43] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:43][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:43] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:43][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:43] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:43][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:43] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:44][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:44] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /index.html?page=teams HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:45:53][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:45:53] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /index.html HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:47:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:47:02] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /index.html?page=teams HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:16][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:16] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:49:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:49:41] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /index.html?page=viewteam HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:57][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:57] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:50:59][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:50:59] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:06][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:06][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 22:51:06][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'GOD KING LUIGI#Udem' in region 'NA'
+[02-Dec-26 22:51:06][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:51:06][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=GOD KING LUIGI%23Udem&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:07][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:51:07][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:51:07][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] GOD KING LUIGI #Udem      | Level: 731  [Summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0]
+[02-Dec-26 22:51:07][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:07][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8441)
+[02-Dec-26 22:51:07][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 22:51:07][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Sakurajima#\u685c\u9ebb\u8863' in region 'NA'
+[02-Dec-26 22:51:07][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:51:07][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Sakurajima%23\u685c\u9ebb\u8863&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:07][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:51:07][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:51:07][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Sakurajima #\u685c\u9ebb\u8863      | Level: 539  [Summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ]
+[02-Dec-26 22:51:07][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/-SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:07][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10644)
+[02-Dec-26 22:51:07][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Chaedfast#UdeM' in region 'NA'
+[02-Dec-26 22:51:07][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:51:07][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Chaedfast%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:08][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:51:08][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:51:08][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Chaedfast #UdeM      | Level: 644  [Summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA]
+[02-Dec-26 22:51:08][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:08][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10885)
+[02-Dec-26 22:51:08][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Baggie#UdeM' in region 'NA'
+[02-Dec-26 22:51:08][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:51:08][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Baggie%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:08][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:51:08][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:51:08][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Baggie #UdeM         | Level: 1036 [Summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4]
+[02-Dec-26 22:51:08][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:09][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12999)
+[02-Dec-26 22:51:09][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Skamandrios#UdeM' in region 'NA'
+[02-Dec-26 22:51:09][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:51:09][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Skamandrios%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:09][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:51:09][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:51:09][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Skamandrios #UdeM    | Level: 966  [Summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI]
+[02-Dec-26 22:51:09][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:51:09][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12210)
+[02-Dec-26 22:51:09][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:09] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /index.html?page=draft&team=1&style=Dive+Composition&side=blue HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:51:10][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:51:10] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /index.html?page=viewteam HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:52:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:52:30] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:11][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:11][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 22:56:11][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'dearbuni#bear' in region 'NA'
+[02-Dec-26 22:56:11][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:56:11][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=dearbuni%23bear&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:11][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:56:11][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:56:11][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] dearbuni #bear            | Level: 266  [Summoner ID: FDn-ZtUsPJt-8tc4OvIwi_YuIEQCOvdT6tHv-IAY9yCpi8QRsDl1uFjEWg]
+[02-Dec-26 22:56:11][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: FDn-ZtUsPJt-8tc4OvIwi_YuIEQCOvdT6tHv-IAY9yCpi8QRsDl1uFjEWg (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/FDn-ZtUsPJt-8tc4OvIwi_YuIEQCOvdT6tHv-IAY9yCpi8QRsDl1uFjEWg/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:12][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7368)
+[02-Dec-26 22:56:12][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 22:56:12][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'ConcCourseCrash#NA1' in region 'NA'
+[02-Dec-26 22:56:12][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:56:12][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=ConcCourseCrash%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:12][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:56:12][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:56:12][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] ConcCourseCrash #NA1      | Level: 49   [Summoner ID: sz-PX8uj4HXxdW8nTLb2EfeDWe4HJ2AwIq2mQZNOK_euWkAj9cgvtoweyw]
+[02-Dec-26 22:56:12][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: sz-PX8uj4HXxdW8nTLb2EfeDWe4HJ2AwIq2mQZNOK_euWkAj9cgvtoweyw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/sz-PX8uj4HXxdW8nTLb2EfeDWe4HJ2AwIq2mQZNOK_euWkAj9cgvtoweyw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:13][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 6700)
+[02-Dec-26 22:56:13][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'MTSU Maymasters7#MTSU' in region 'NA'
+[02-Dec-26 22:56:13][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:56:13][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=MTSU Maymasters7%23MTSU&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:13][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:56:13][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:56:13][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] MTSU Maymasters7 #MTSU    | Level: 726  [Summoner ID: rTMcHHKKNDXAERB7pInfhkDa29xGzzB8kininwPYALzIIOs]
+[02-Dec-26 22:56:13][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: rTMcHHKKNDXAERB7pInfhkDa29xGzzB8kininwPYALzIIOs (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/rTMcHHKKNDXAERB7pInfhkDa29xGzzB8kininwPYALzIIOs/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:13][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 9642)
+[02-Dec-26 22:56:13][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'AxLxExX#0000' in region 'NA'
+[02-Dec-26 22:56:13][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:56:13][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=AxLxExX%230000&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:14][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:56:14][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:56:14][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] AxLxExX #0000             | Level: 549  [Summoner ID: TR1lsgYLIIDa5niFPq_CzEjOqp48Zr8-86JRHzNU7DJUD_EN]
+[02-Dec-26 22:56:14][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: TR1lsgYLIIDa5niFPq_CzEjOqp48Zr8-86JRHzNU7DJUD_EN (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/TR1lsgYLIIDa5niFPq_CzEjOqp48Zr8-86JRHzNU7DJUD_EN/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:14][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 11417)
+[02-Dec-26 22:56:14][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Fleost#3003' in region 'NA'
+[02-Dec-26 22:56:14][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:56:14][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Fleost%233003&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:14][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:56:14][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:56:14][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Fleost #3003              | Level: 807  [Summoner ID: 0Em90Z6IoUR3T0RAvO14-ob_T2E5eAyudbwm0J6S4EGJR8IG]
+[02-Dec-26 22:56:14][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 0Em90Z6IoUR3T0RAvO14-ob_T2E5eAyudbwm0J6S4EGJR8IG (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/0Em90Z6IoUR3T0RAvO14-ob_T2E5eAyudbwm0J6S4EGJR8IG/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0'})
+[02-Dec-26 22:56:15][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 11352)
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /index.html?page=draft&team=1&style=Dive+Composition&side=blue HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:56:15][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:56:15] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /index.html?page=teams HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:11][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:11] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /index.html HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:12][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:12] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:57:39] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:57:59][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:57:59][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 22:57:59][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Need a Hooker#BLEU' in region 'NA'
+[02-Dec-26 22:57:59][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:57:59][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Need a Hooker%23BLEU&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:57:59][OPGG.py->utils           : 305][INFO   ] : Found 0 results for region NA
+[02-Dec-26 22:57:59][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 0 results.
+[02-Dec-26 22:57:59][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Haddock2077#NA1' in region 'NA'
+[02-Dec-26 22:57:59][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:57:59][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Haddock2077%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:58:00][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:00][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:00][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Haddock2077 #NA1          | Level: 547  [Summoner ID: feFja8RwFlNDuC7ZgkFo99K-PYpoVCdNWiVwT-gr28NHkqYf]
+[02-Dec-26 22:58:00][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: feFja8RwFlNDuC7ZgkFo99K-PYpoVCdNWiVwT-gr28NHkqYf (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/feFja8RwFlNDuC7ZgkFo99K-PYpoVCdNWiVwT-gr28NHkqYf/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:58:00][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 11593)
+[02-Dec-26 22:58:00][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 22:58:00][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Giganotosaure  4#7974' in region 'NA'
+[02-Dec-26 22:58:00][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:58:00][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Giganotosaure  4%237974&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:58:00][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:00][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:00][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Giganotosaure  4 #7974    | Level: 101  [Summoner ID: SdiIp3nboEg16oXMXQATyiT2eLqlUUyNF_V3fsbpjFZJwpzEGR770It9gw]
+[02-Dec-26 22:58:00][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: SdiIp3nboEg16oXMXQATyiT2eLqlUUyNF_V3fsbpjFZJwpzEGR770It9gw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/SdiIp3nboEg16oXMXQATyiT2eLqlUUyNF_V3fsbpjFZJwpzEGR770It9gw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:58:01][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 6525)
+[02-Dec-26 22:58:01][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'DrDouggy#4477' in region 'NA'
+[02-Dec-26 22:58:01][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:58:01][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=DrDouggy%234477&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:58:01][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:01][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:01][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] DrDouggy #4477            | Level: 538  [Summoner ID: KmapjyBtejH2nJlEHEMYTTH0mgAEQwzpieUDdujXVKsPHSut]
+[02-Dec-26 22:58:01][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: KmapjyBtejH2nJlEHEMYTTH0mgAEQwzpieUDdujXVKsPHSut (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/KmapjyBtejH2nJlEHEMYTTH0mgAEQwzpieUDdujXVKsPHSut/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:58:01][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 10792)
+[02-Dec-26 22:58:01][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Benunu100#1931' in region 'NA'
+[02-Dec-26 22:58:01][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:58:01][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Benunu100%231931&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:58:02][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:02][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:02][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Benunu100 #1931           | Level: 513  [Summoner ID: mHQg2Se9IG7-at4cu557NiIoH_zDpbibJVUsFjIcVB7R7A3GI8-WZ6EHdw]
+[02-Dec-26 22:58:02][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: mHQg2Se9IG7-at4cu557NiIoH_zDpbibJVUsFjIcVB7R7A3GI8-WZ6EHdw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/mHQg2Se9IG7-at4cu557NiIoH_zDpbibJVUsFjIcVB7R7A3GI8-WZ6EHdw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36'})
+[02-Dec-26 22:58:02][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8480)
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /index.html?page=draft&team=1&style=Dive+Composition&side=blue HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:02][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:02] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:08][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:08] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:23][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:24][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[02-Dec-26 22:58:24][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'dearbuni#bear' in region 'NA'
+[02-Dec-26 22:58:24][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:58:24][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=dearbuni%23bear&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:24][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:24][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:24][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] dearbuni #bear            | Level: 266  [Summoner ID: FDn-ZtUsPJt-8tc4OvIwi_YuIEQCOvdT6tHv-IAY9yCpi8QRsDl1uFjEWg]
+[02-Dec-26 22:58:24][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: FDn-ZtUsPJt-8tc4OvIwi_YuIEQCOvdT6tHv-IAY9yCpi8QRsDl1uFjEWg (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/FDn-ZtUsPJt-8tc4OvIwi_YuIEQCOvdT6tHv-IAY9yCpi8QRsDl1uFjEWg/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:24][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 7368)
+[02-Dec-26 22:58:24][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[02-Dec-26 22:58:24][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'ConcCourseCrash#NA1' in region 'NA'
+[02-Dec-26 22:58:24][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:58:24][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=ConcCourseCrash%23NA1&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:25][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:25][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:25][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] ConcCourseCrash #NA1      | Level: 49   [Summoner ID: sz-PX8uj4HXxdW8nTLb2EfeDWe4HJ2AwIq2mQZNOK_euWkAj9cgvtoweyw]
+[02-Dec-26 22:58:25][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: sz-PX8uj4HXxdW8nTLb2EfeDWe4HJ2AwIq2mQZNOK_euWkAj9cgvtoweyw (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/sz-PX8uj4HXxdW8nTLb2EfeDWe4HJ2AwIq2mQZNOK_euWkAj9cgvtoweyw/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:25][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 6700)
+[02-Dec-26 22:58:25][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'MTSU Maymasters7#MTSU' in region 'NA'
+[02-Dec-26 22:58:25][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:58:25][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=MTSU Maymasters7%23MTSU&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:25][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:25][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:25][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] MTSU Maymasters7 #MTSU    | Level: 726  [Summoner ID: rTMcHHKKNDXAERB7pInfhkDa29xGzzB8kininwPYALzIIOs]
+[02-Dec-26 22:58:25][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: rTMcHHKKNDXAERB7pInfhkDa29xGzzB8kininwPYALzIIOs (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/rTMcHHKKNDXAERB7pInfhkDa29xGzzB8kininwPYALzIIOs/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:25][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 9642)
+[02-Dec-26 22:58:25][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'AxLxExX#0000' in region 'NA'
+[02-Dec-26 22:58:25][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:58:25][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=AxLxExX%230000&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:26][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:26][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:26][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] AxLxExX #0000             | Level: 549  [Summoner ID: TR1lsgYLIIDa5niFPq_CzEjOqp48Zr8-86JRHzNU7DJUD_EN]
+[02-Dec-26 22:58:26][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: TR1lsgYLIIDa5niFPq_CzEjOqp48Zr8-86JRHzNU7DJUD_EN (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/TR1lsgYLIIDa5niFPq_CzEjOqp48Zr8-86JRHzNU7DJUD_EN/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:26][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 11417)
+[02-Dec-26 22:58:26][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'Fleost#3003' in region 'NA'
+[02-Dec-26 22:58:26][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[02-Dec-26 22:58:26][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=Fleost%233003&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:26][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[02-Dec-26 22:58:26][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[02-Dec-26 22:58:26][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] Fleost #3003              | Level: 807  [Summoner ID: 0Em90Z6IoUR3T0RAvO14-ob_T2E5eAyudbwm0J6S4EGJR8IG]
+[02-Dec-26 22:58:26][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 0Em90Z6IoUR3T0RAvO14-ob_T2E5eAyudbwm0J6S4EGJR8IG (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/0Em90Z6IoUR3T0RAvO14-ob_T2E5eAyudbwm0J6S4EGJR8IG/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1'})
+[02-Dec-26 22:58:27][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 11352)
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "POST /api/opponents HTTP/1.1" 200 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /index.html?page=draft&team=1&style=Dive+Composition&side=blue HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[02-Dec-26 22:58:27][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [02/Dec/2026 22:58:27] "[36mGET /components/ViewTeam.js HTTP/1.1[0m" 304 -

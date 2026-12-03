@@ -15,11 +15,6 @@ export default function renderNavbar(page) {
          href="index.html?page=generate">
         Generate Drafts
       </a>
-
-      <a class="${page === "viewteam" ? "active" : ""}"
-         href="index.html?page=viewteam">
-        View Team
-      </a>
     </nav>
   `;
 }
