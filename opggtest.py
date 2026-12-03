@@ -130,7 +130,9 @@ async def fetch_opponents(link):
                         "id": champion.id,
                         "name": champion_names.get(champion.id)
                                 or f"Champion {champion.id}",
-                        "play": champion.play
+                        "play": champion.play,
+                        "win": champion.win,
+                        "lose": champion.lose
                     })
 
             # Store player information
@@ -148,3 +150,8 @@ def get_opponents(link):
     return asyncio.run(
         asyncio.wait_for(fetch_opponents(link), timeout=60)
     )
+
+if __name__ == "__main__":
+    link = "https://op.gg/lol/multisearch/na?summoners=Husbando%23Wifey%2Cincelwarrior67%23chud%2CGoruk%231864%2CRanzadet%23NA1%2CAsteroo%2340k"
+    opponents = get_opponents(link)
+    print(opponents)
