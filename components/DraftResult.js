@@ -1,8 +1,9 @@
 import { $, make, loadTeams } from "./Storage.js";
+import { renderPlayer } from "./ViewTeam.js";
 
 export default function renderDraftResult() {
   document.querySelector("main").outerHTML = `
-    <main class="page" id="draft-page">
+    <main class="page view-team" id="draft-page">
 
       <h1>Draft Preview</h1>
 
@@ -45,6 +46,14 @@ export default function renderDraftResult() {
       <p class="muted center">
         This preview is temporary. No draft is saved.
       </p>
+
+      <section>
+        <h2>Opponent Information</h2>
+
+        <p id="team-status"></p>
+
+        <div id="team-results"></div>
+      </section>
 
     </main>
   `;
@@ -204,117 +213,29 @@ export default function renderDraftResult() {
   });
 
   renderDraft();
+  fetchOpponents();
 }
 
+function fetchOpponents() {
+  const data = JSON.parse(
+    localStorage.getItem("draft-assistant-opponent-data")
+  );
 
-async function fetchOpponents() {
-  const link = params.get("opponent");
+  const results = $("team-results");
 
-  if (!link) {
-    $("opponent-status").textContent =
-      "No opponent link provided.";
+  if (!data) {
+    $("team-status").textContent =
+      "No opponent data available.";
+
     return;
   }
 
-  $("opponent-status").textContent =
-    "Retrieving opponent information...";
+  results.replaceChildren();
 
-  try {
-    const response = await fetch("/api/opponents", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify({ link })
-    });
+  data.players.forEach(player => {
+    results.append(renderPlayer(player));
+  });
 
-    const data = await response.json();
-
-    if (!response.ok) {
-      throw new Error(data.error);
-    }
-
-    $("opponent-status").textContent =
-      "Data provided by OP.GG";
-
-    const container = $("opponent-players");
-
-    container.replaceChildren();
-
-    data.players.forEach(player => {
-      const card = make("article", "", "player-card");
-      const details = make("div");
-
-      if (player.error) {
-        card.append(
-          make("h3", player.game_name),
-          make("p", player.error)
-        );
-
-        container.append(card);
-        return;
-      }
-
-      let rank = "Unranked / Unavailable";
-
-      if (player.solo_rank) {
-        const tier = player.solo_rank.tier;
-        const division = player.solo_rank.division;
-
-        if (["MASTER", "GRANDMASTER", "CHALLENGER"]
-            .includes(tier.toUpperCase())) {
-          rank = tier;
-        } else {
-          rank = tier + " " + (division ?? "");
-        }
-      }
-
-      details.append(
-        make("h3", player.game_name + "#" + player.tagline),
-        make("p", "Solo Rank: " + rank)
-      );
-
-      const table = make("table");
-      const header = table.createTHead().insertRow();
-
-      header.append(
-        make("th", "Champion"),
-        make("th", "Games Played")
-      );
-
-      const tbody = table.createTBody();
-
-      player.most_champions.forEach(champion => {
-        const row = tbody.insertRow();
-
-        row.append(
-          make("td", champion.name),
-          make("td", String(champion.play ?? "—"))
-        );
-      });
-
-      details.append(
-        make(
-          "p",
-          "Champion queue: " +
-          (player.champion_game_type || "Unknown"),
-          "muted"
-        )
-      );
-
-      if (!player.most_champions.length) {
-        details.append(
-          make("p", "No champion statistics available.")
-        );
-      }
-
-      card.append(details, table);
-      container.append(card);
-    });
-
-    console.log(data.players);
-
-  } catch (error) {
-    $("opponent-status").textContent = error.message;
-  }
+  $("team-status").textContent =
+    "Data provided by OP.GG";
 }
