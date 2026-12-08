@@ -1,4 +1,4 @@
-import { $, loadTeams, fillSelect } from "./Storage.js";
+import { $, loadTeams, fillSelect, opggKey } from "./Storage.js";
 
 export default function renderGenerateDraft() {
   document.querySelector("main").outerHTML = `
@@ -97,7 +97,7 @@ export default function renderGenerateDraft() {
       }
 
       localStorage.setItem(
-        "draft-assistant-opponent-data",
+        opggKey,
         JSON.stringify(data)
       );
 

@@ -1,4 +1,4 @@
-import { $, make, loadTeams } from "./Storage.js";
+import { $, make, loadTeams, opggKey } from "./Storage.js";
 import { renderPlayer } from "./ViewTeam.js";
 
 export default function renderDraftResult() {
@@ -218,7 +218,7 @@ export default function renderDraftResult() {
 
 function fetchOpponents() {
   const data = JSON.parse(
-    localStorage.getItem("draft-assistant-opponent-data")
+    localStorage.getItem(opggKey)
   );
 
   const results = $("team-results");

@@ -7,6 +7,7 @@ const roles = [
 ];
 
 const storageKey = "draft-assistant-frontend-teams";
+const opggKey = "draft-assistant-opponent-data";
 
 const $ = id => document.getElementById(id);
 
@@ -84,5 +85,6 @@ export {
   button,
   loadTeams,
   saveTeams,
-  fillSelect
+  fillSelect,
+  opggKey
 };
