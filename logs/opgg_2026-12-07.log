@@ -337,3 +337,117 @@ TypeError: argument of type 'NoneType' is not a container or iterable
 [07-Dec-26 23:18:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:18:39] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
 [07-Dec-26 23:18:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:18:39] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
 [07-Dec-26 23:18:39][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:18:39] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /index.html?page=teams HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:30][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:30] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:37][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:37] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /index.html HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:27:40][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:27:40] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /index.html?page=teams HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:28:41][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:28:41] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /index.html?page=generate HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:18][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:18] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:29:42][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:42][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[07-Dec-26 23:29:42][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'GOD KING LUIGI#Udem' in region 'NA'
+[07-Dec-26 23:29:42][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[07-Dec-26 23:29:42][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=GOD KING LUIGI%23Udem&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:43][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[07-Dec-26 23:29:43][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[07-Dec-26 23:29:43][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] GOD KING LUIGI #Udem      | Level: 731  [Summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0]
+[07-Dec-26 23:29:43][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/a-6vzwxFg2p9kqbapATeZBKJ_kfllIop3P7TIq-hcvm_KRb0/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:43][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8441)
+[07-Dec-26 23:29:43][OPGG.py->opgg            :1642][INFO   ] : Returning cached seasons data for lang=en_US
+[07-Dec-26 23:29:43][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Sakurajima#\u685c\u9ebb\u8863' in region 'NA'
+[07-Dec-26 23:29:43][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[07-Dec-26 23:29:43][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Sakurajima%23\u685c\u9ebb\u8863&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:44][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[07-Dec-26 23:29:44][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[07-Dec-26 23:29:44][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Sakurajima #\u685c\u9ebb\u8863      | Level: 539  [Summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ]
+[07-Dec-26 23:29:44][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: -SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/-SnM4WpW5Mg0s4YWRGxgQFI6AKsl-3AyYy0PiffHA3xQXGSn_xYk6XZBsQ/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:44][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8341)
+[07-Dec-26 23:29:44][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Chaedfast#UdeM' in region 'NA'
+[07-Dec-26 23:29:44][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[07-Dec-26 23:29:44][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Chaedfast%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:45][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[07-Dec-26 23:29:45][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[07-Dec-26 23:29:45][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Chaedfast #UdeM      | Level: 645  [Summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA]
+[07-Dec-26 23:29:45][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/y1ztvyxNZi-g90nvkyeTHvTBElWg82foLGN9-XuvspaXP5QlxRJ64wTaPA/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:45][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 8864)
+[07-Dec-26 23:29:45][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Baggie#UdeM' in region 'NA'
+[07-Dec-26 23:29:45][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[07-Dec-26 23:29:45][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Baggie%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:46][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[07-Dec-26 23:29:46][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[07-Dec-26 23:29:46][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Baggie #UdeM         | Level: 1042 [Summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4]
+[07-Dec-26 23:29:46][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4 (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/v_nN1oXIA1fv1lHEVpDSjDkGpbU-nFxn95W7Amx1RF84lK4/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:46][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12997)
+[07-Dec-26 23:29:46][OPGG.py->opgg            : 261][INFO   ] : Starting summoner search for 'UdeM Skamandrios#UdeM' in region 'NA'
+[07-Dec-26 23:29:46][OPGG.py->opgg            : 275][INFO   ] : Searching specific region: NA
+[07-Dec-26 23:29:46][OPGG.py->utils           : 296][INFO   ] : Sending search request to OPGG API... (API_URL = https://lol-api-summoner.op.gg/api/v3/NA/summoners?riot_id=UdeM Skamandrios%23UdeM&hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:46][OPGG.py->utils           : 305][INFO   ] : Found 1 results for region NA
+[07-Dec-26 23:29:46][OPGG.py->opgg            : 309][INFO   ] : Search completed. Found 1 results.
+[07-Dec-26 23:29:46][OPGG.py->opgg            : 419][INFO   ] : Fetching profile for summoner result: [NA  ] UdeM Skamandrios #UdeM    | Level: 967  [Summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI]
+[07-Dec-26 23:29:46][OPGG.py->utils           : 379][INFO   ] : Fetching profile for summoner ID: 1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI (API_URL = https://lol-api-summoner.op.gg/api/NA/summoners/1TJe_aoNlALQ1Mslpj5mtzoTnf5PsNwXuPNPSG0AeCM0NSI/summary?hl=en_US, HEADERS = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:29:47][OPGG.py->utils           : 385][INFO   ] : Request to OPGG API was successful (Content Length: 12204)
+[07-Dec-26 23:29:47][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:29:47] "POST /api/opponents HTTP/1.1" 200 -
+[07-Dec-26 23:30:16][OPGG.py->opgg            : 134][INFO   ] : OPGG.__init__(SUMMONER_API_URL=https://lol-api-summoner.op.gg/api, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1'})
+[07-Dec-26 23:30:16][OPGG.py->opgg            :1313][INFO   ] : Fetching champion stats for tier=emerald_plus, region=global, version=None, queue_type=SOLORANKED, season_id=None
+[07-Dec-26 23:30:17][OPGG.py->utils           : 665][INFO   ] : Request to OPGG Champion API was successful (Content Length: 210733)
+[07-Dec-26 23:30:17][OPGG.py->opgg            : 763][INFO   ] : Returning 261 cached champions for lang=en_US
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "POST /api/draft HTTP/1.1" 200 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /index.html?page=draft&team=1&style=Dive+Composition&side=red HTTP/1.1[0m" 304 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:30:17][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:30:17] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:31:47][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:31:47] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[07-Dec-26 23:31:48][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:31:48] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /index.html HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /main.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /components/Navbar.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /components/TeamProfile.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /components/Home.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /components/GenerateDraft.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /components/DraftResult.js HTTP/1.1[0m" 304 -
+[07-Dec-26 23:46:36][werkzeug->_internal       :  97][INFO   ] : 127.0.0.1 - - [07/Dec/2026 23:46:36] "[36mGET /components/Storage.js HTTP/1.1[0m" 304 -
