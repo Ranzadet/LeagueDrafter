@@ -4,7 +4,6 @@ from urllib.parse import urlsplit, parse_qs
 from opgg.opgg import OPGG
 from opgg.params import Region, Queue, SearchReturnType
 
-
 def parse_opgg_link(link):
     url = urlsplit(link.strip())
 

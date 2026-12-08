@@ -2,6 +2,7 @@ from pathlib import Path
 
 from flask import Flask, request, jsonify, send_from_directory
 from opggtest import get_opponents
+from draft_engine import generate_draft, get_base_winrates
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -77,8 +78,36 @@ def opponents():
         return jsonify({
             "error": "Unable to retrieve OP.GG data."
         }), 502
+@app.route("/api/draft", methods=["POST"])
+def draft():
+    data = request.get_json()
 
+    try:
+        print("Loading base win rates...")
 
+        base_winrates = get_base_winrates()
+
+        print("Calculating draft...")
+
+        result = generate_draft(
+            data["our_team"],
+            data["enemy_team"],
+            data["style"],
+            data["side"],
+            base_winrates
+        )
+
+        print("Draft successfully generated.")
+
+        return jsonify(result)
+
+    except Exception as error:
+        import traceback
+        traceback.print_exc()
+
+        return jsonify({
+            "error": str(error)
+        }), 502
 if __name__ == "__main__":
     app.run(
         host="127.0.0.1",
