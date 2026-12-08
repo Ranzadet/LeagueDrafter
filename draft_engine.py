@@ -99,7 +99,7 @@ def load_champion_roles():
     }
 
 
-def win_rate_fraction(value):
+def win_rate_fraction(value, is_percentage=False):
 
     if value is None or isinstance(value, bool):
         return None
@@ -115,7 +115,22 @@ def win_rate_fraction(value):
     if not math.isfinite(value) or not 0 <= value <= 100:
         return None
 
-    return value / 100 if is_percent or value > 1 else value
+    return (
+        value / 100
+        if is_percentage or is_percent or value > 1
+        else value
+    )
+
+
+def combined_winrate(games_played, player_winrate, base_winrate):
+
+    if player_winrate is None:
+        player_winrate = base_winrate
+
+    return (
+        games_played * player_winrate
+        + 100 * base_winrate
+    ) / (100 + games_played)
 
 
 def extract_base_winrates(stats, champion_names):
@@ -373,6 +388,26 @@ def build_pools(team, scores, rates, enemy=False):
             # Champion play frequency
             frequency = games / total * 0.1 if total else 0.0
 
+            player_winrate_value = champion.get("win_rate")
+            player_winrate = win_rate_fraction(
+                player_winrate_value,
+                is_percentage=True
+            )
+
+            if (
+                player_winrate_value is not None and
+                player_winrate is None
+            ):
+                raise ValueError(
+                    f"Invalid win rate for {name} and {player_name}."
+                )
+
+            adjusted_winrate = combined_winrate(
+                games,
+                player_winrate,
+                rates[key]
+            )
+
             if enemy:
 
                 comfort = estimated
@@ -409,7 +444,7 @@ def build_pools(team, scores, rates, enemy=False):
 
                 "frequency": frequency,
 
-                "base_winrate": rates[key],
+                "combined_winrate": adjusted_winrate,
 
                 "styles": scores[key]
 
@@ -449,7 +484,7 @@ def pick_score(champion, style=None, enemy=False):
 
     return (
         champion["comfort"] / 40
-        + champion["base_winrate"]
+        + champion["combined_winrate"]
         + fit
         + frequency
     )
@@ -471,7 +506,7 @@ def ban_score(champion, chooser_style, matchups):
     return (
         champion["estimated_comfort"] / 40
         + champion["frequency"]
-        + champion["base_winrate"]
+        + champion["combined_winrate"]
         + counter_score(champion, chooser_style, matchups)
     )
 
@@ -731,6 +766,6 @@ def generate_draft(
 
         "warnings": warnings,
 
-        "scoring_version": "season-frequency-role-v3"
+        "scoring_version": "player-winrate-weighted-v4"
 
     }

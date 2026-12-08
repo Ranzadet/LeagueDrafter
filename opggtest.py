@@ -96,9 +96,18 @@ def season_total(summoner, champion_game_type):
     if not queue:
         return None
 
+    queues = (
+        {"SOLO", "FLEX"}
+        if queue == "RANKED"
+        else {queue}
+    )
+
+    total = 0
+    found = False
+
     for league in summoner.league_stats or []:
 
-        if normalize_queue(league.game_type) != queue:
+        if normalize_queue(league.game_type) not in queues:
             continue
 
         wins = getattr(league, "win", None)
@@ -116,9 +125,10 @@ def season_total(summoner, champion_game_type):
             and wins >= 0
             and losses >= 0
         ):
-            return wins + losses
+            total += wins + losses
+            found = True
 
-    return None
+    return total if found else None
 
 
 def select_opponent_champions(opponents):
@@ -305,13 +315,11 @@ async def fetch_opponents(link, view_team=False):
                         "win_rate": win_rate
                     })
 
-            # Retrieve total seasonal games using league_stats
-            total_games = None
-
-            for league in summoner.league_stats or []:
-                if league.game_type == "SOLORANKED":
-                    total_games = league.win + league.lose
-                    break
+            # Keep the season total on the same queue as champion stats.
+            total_games = season_total(
+                summoner,
+                champion_game_type
+            )
 
             # Retrieve most-played champion
             most_played_champion = (

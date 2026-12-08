@@ -30,6 +30,26 @@ export default function renderTeamProfile() {
 
       <h2 id="team-title"></h2>
 
+      <section class="team-opgg-sync">
+        <label for="team-opgg-link">
+          Your team’s OP.GG multisearch link
+        </label>
+
+        <input type="url"
+               id="team-opgg-link"
+               placeholder="https://op.gg/lol/multisearch/na?summoners=...">
+
+        <button id="sync-team-opgg" type="button">
+          Import / Refresh Stats
+        </button>
+
+        <p id="team-sync-status"
+           class="muted"
+           role="status"
+           aria-live="polite">
+        </p>
+      </section>
+
       <div id="player-list" class="player-list"></div>
 
     </main>
@@ -63,6 +83,32 @@ export default function renderTeamProfile() {
 
     </dialog>
 
+    <dialog id="team-sync-dialog">
+
+      <form id="team-sync-form">
+
+        <h2>Assign Your Team’s OP.GG Accounts</h2>
+
+        <div id="team-sync-role-list"></div>
+
+        <p id="team-sync-error" class="error" role="alert"></p>
+
+        <div class="actions">
+
+          <button type="button" data-close>
+            Cancel
+          </button>
+
+          <button class="primary" type="submit">
+            Import Stats
+          </button>
+
+        </div>
+
+      </form>
+
+    </dialog>
+
     <dialog id="player-dialog">
 
       <form id="player-form">
@@ -86,35 +132,17 @@ export default function renderTeamProfile() {
                maxlength="100"
                placeholder="Enter playstyle">
 
-        <label for="player-season-games">
-          Total games this season
-        </label>
-
-        <input id="player-season-games"
-               type="number"
-               min="0"
-               step="1"
-               required>
-
-        <label for="player-most-played">
-          Most-played champion this season
-        </label>
-
-        <input id="player-most-played"
-               placeholder="Champion name (may be outside this pool)">
-
         <p class="muted">
-          Use the same season and queue for all game counts.
+          Import seasonal games, champion games, and win rates from the
+          team OP.GG link. Set comfort manually for each champion.
         </p>
 
         <div class="pool-heading"
-             style="grid-template-columns: minmax(0,1fr) 80px 80px 40px">
+             style="grid-template-columns: minmax(0,1fr) 80px 40px">
 
           <strong>Champion</strong>
 
           <strong>Comfort (1–10)</strong>
-
-          <strong>Games</strong>
 
           <span></span>
 
@@ -162,10 +190,13 @@ export default function renderTeamProfile() {
   let selectedTeam = teams[0];
 
   let editingPlayer = null;
+  let importedTeamData = null;
 
   const playerDialog = $("player-dialog");
 
   const teamDialog = $("team-dialog");
+
+  const teamSyncDialog = $("team-sync-dialog");
 
 
   function selectTeam(id) {
@@ -205,6 +236,9 @@ export default function renderTeamProfile() {
     });
 
     $("team-title").textContent = selectedTeam.name;
+
+    $("team-opgg-link").value =
+      selectedTeam.opgg_link || "";
 
     $("player-list").replaceChildren();
 
@@ -260,7 +294,9 @@ export default function renderTeamProfile() {
 
         make("th", "Comfort level"),
 
-        make("th", "Games")
+        make("th", "Games"),
+
+        make("th", "Win rate")
 
       );
 
@@ -278,10 +314,21 @@ export default function renderTeamProfile() {
 
           make("td", champion.name),
 
-          make("td", String(champion.comfort)),
+          make(
+            "td",
+            champion.comfort == null
+              ? "Set"
+              : String(champion.comfort)
+          ),
 
-          make("td", String(champion.play ?? "—"))
+          make("td", String(champion.play ?? "—")),
 
+          make(
+            "td",
+            champion.win_rate == null
+              ? "—"
+              : champion.win_rate + "%"
+          )
         );
       });
 
@@ -309,7 +356,7 @@ export default function renderTeamProfile() {
     );
 
     row.style.gridTemplateColumns =
-      "minmax(0,1fr) 80px 80px 40px";
+      "minmax(0,1fr) 80px 40px";
 
     const name = make("input");
 
@@ -345,24 +392,6 @@ export default function renderTeamProfile() {
     comfort.value = champion.comfort ?? "";
 
 
-    const games = make("input");
-
-    games.type = "number";
-
-    games.min = 0;
-
-    games.step = 1;
-
-    games.placeholder = "Games";
-
-    games.setAttribute(
-      "aria-label",
-      "Season games on champion"
-    );
-
-    games.value = champion.play ?? "";
-
-
     const remove = button(
       "×",
       () => row.remove()
@@ -376,7 +405,6 @@ export default function renderTeamProfile() {
     row.append(
       name,
       comfort,
-      games,
       remove
     );
 
@@ -396,12 +424,6 @@ export default function renderTeamProfile() {
     $("player-name").value = player?.name || "";
 
     $("player-style").value = player?.style || "";
-
-    $("player-season-games").value =
-      player?.season_games ?? "";
-
-    $("player-most-played").value =
-      player?.most_played_champion || "";
 
     const available = roles.filter(
       r => r === player?.role ||
@@ -474,6 +496,230 @@ export default function renderTeamProfile() {
     addChampionRow();
   });
 
+  $("sync-team-opgg").addEventListener("click", async () => {
+
+    const link = $("team-opgg-link").value.trim();
+
+    if (!link) {
+
+      $("team-sync-status").textContent =
+        "Enter your team’s OP.GG multisearch link.";
+
+      return;
+    }
+
+    const syncButton = $("sync-team-opgg");
+
+    syncButton.disabled = true;
+
+    $("team-sync-status").textContent =
+      "Retrieving your team’s OP.GG data...";
+
+    try {
+
+      const response = await fetch("/api/opponents", {
+
+        method: "POST",
+
+        headers: {
+          "Content-Type": "application/json"
+        },
+
+        body: JSON.stringify({ link })
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.error || "Unable to retrieve OP.GG data.");
+      }
+
+      if (
+        !Array.isArray(data.players) ||
+        data.players.length !== 5 ||
+        data.players.some(player => player.error)
+      ) {
+        throw new Error(
+          "Unable to retrieve all five player profiles."
+        );
+      }
+
+      const invalidPlayer = data.players.find(player =>
+        !Number.isInteger(player.season_games) ||
+        player.season_games < 0 ||
+        !Array.isArray(player.most_champions) ||
+        !player.most_champions.length ||
+        player.most_champions.some(champion =>
+          !champion.name ||
+          !Number.isInteger(champion.play) ||
+          champion.play < 0 ||
+          (
+            champion.win_rate != null &&
+            (
+              !Number.isFinite(champion.win_rate) ||
+              champion.win_rate < 0 ||
+              champion.win_rate > 100
+            )
+          )
+        )
+      );
+
+      if (invalidPlayer) {
+        throw new Error(
+          "OP.GG did not provide complete seasonal champion statistics for " +
+          invalidPlayer.game_name + "."
+        );
+      }
+
+      importedTeamData = data;
+
+      $("team-sync-role-list").replaceChildren();
+
+      $("team-sync-error").textContent = "";
+
+      data.players.forEach((player, index) => {
+
+        const row = make(
+          "div",
+          "",
+          "opponent-role-row"
+        );
+
+        const info = make("div");
+
+        const accountName =
+          player.game_name + "#" + player.tagline;
+
+        const label = make("label", accountName);
+
+        const games = make(
+          "p",
+          "Season games: " + player.season_games,
+          "muted"
+        );
+
+        const select = make("select");
+
+        select.id = "team-sync-role-" + index;
+
+        select.required = true;
+
+        label.htmlFor = select.id;
+
+        fillSelect(select, [
+          ["", "Select Position"],
+          ...roles.map(role => [role, role])
+        ]);
+
+        info.append(label, games);
+
+        row.append(info, select);
+
+        $("team-sync-role-list").append(row);
+      });
+
+      teamSyncDialog.showModal();
+
+    } catch (error) {
+
+      $("team-sync-status").textContent = error.message;
+
+    } finally {
+
+      syncButton.disabled = false;
+    }
+  });
+
+
+  $("team-sync-form").addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const assignments = importedTeamData.players.map(
+      (player, index) => ({
+        player,
+        role: $("team-sync-role-" + index).value
+      })
+    );
+
+    const assignedRoles = assignments.map(
+      assignment => assignment.role
+    );
+
+    if (
+      new Set(assignedRoles).size !== roles.length ||
+      assignedRoles.some(role => !roles.includes(role))
+    ) {
+      $("team-sync-error").textContent =
+        "Assign each OP.GG account to a different position.";
+
+      return;
+    }
+
+    selectedTeam.players = assignments.map(
+      ({ player, role }) => {
+
+        const existing = selectedTeam.players.find(
+          profile => profile.role === role
+        );
+
+        const previousChampions = new Map(
+          (existing?.champions || []).map(champion => [
+            String(champion.name)
+              .toLowerCase()
+              .replace(/[^a-z0-9]/g, ""),
+            champion
+          ])
+        );
+
+        const champions = player.most_champions.map(champion => {
+
+          const key = champion.name
+            .toLowerCase()
+            .replace(/[^a-z0-9]/g, "");
+
+          const previous = previousChampions.get(key);
+
+          return {
+            name: champion.name,
+            comfort: previous?.comfort ?? null,
+            play: champion.play,
+            win_rate: champion.win_rate
+          };
+        });
+
+        return {
+          name: existing?.name ||
+            (player.game_name + "#" + player.tagline),
+          role,
+          style: existing?.style || "",
+          season_games: player.season_games,
+          most_played_champion:
+            player.most_played_champion ||
+            champions[0]?.name ||
+            null,
+          champions
+        };
+      }
+    );
+
+    selectedTeam.opgg_link = $("team-opgg-link").value.trim();
+
+    saveTeams(teams);
+
+    renderTeams();
+
+    const needsComfort = selectedTeam.players.some(player =>
+      player.champions.some(champion => champion.comfort == null)
+    );
+
+    $("team-sync-status").textContent = needsComfort
+      ? "Stats imported. Set comfort (1–10) for new champions marked “Set” before generating a draft."
+      : "OP.GG stats imported for all five players.";
+
+    teamSyncDialog.close();
+  });
+
 
   $("player-form").addEventListener("submit", event => {
 
@@ -484,12 +730,6 @@ export default function renderTeamProfile() {
     const role = $("player-role").value;
 
     const style = $("player-style").value.trim();
-
-    const seasonGames = Number(
-      $("player-season-games").value
-    );
-
-    const mostPlayed = $("player-most-played").value.trim();
 
     const champions = [];
 
@@ -505,30 +745,11 @@ export default function renderTeamProfile() {
       );
     }
 
-    if (
-      $("player-season-games").value === "" ||
-      !Number.isInteger(seasonGames) ||
-      seasonGames < 0
-    ) {
-
-      return error(
-        "Enter total seasonal games."
-      );
-    }
-
-    if (seasonGames > 0 && !mostPlayed) {
-
-      return error(
-        "Enter your most-played champion this season."
-      );
-    }
-
     for (const row of $("champion-inputs").children) {
 
       const [
         championInput,
-        comfortInput,
-        gamesInput
+        comfortInput
       ] = row.querySelectorAll("input");
 
       const championName = championInput.value.trim();
@@ -537,8 +758,7 @@ export default function renderTeamProfile() {
 
       if (
         !championName &&
-        !comfortInput.value &&
-        !gamesInput.value
+        !comfortInput.value
       ) {
 
         continue;
@@ -568,18 +788,10 @@ export default function renderTeamProfile() {
         );
       }
 
-      const play = Number(gamesInput.value);
-
-      if (
-        gamesInput.value === "" ||
-        !Number.isInteger(play) ||
-        play < 0
-      ) {
-
-        return error(
-          "Enter seasonal games for each champion (0 if never played)."
-        );
-      }
+      const previousChampion = editingPlayer?.champions?.find(
+        champion => champion.name.toLowerCase() ===
+          championName.toLowerCase()
+      );
 
       champions.push({
 
@@ -587,7 +799,9 @@ export default function renderTeamProfile() {
 
         comfort,
 
-        play
+        play: previousChampion?.play ?? null,
+
+        win_rate: previousChampion?.win_rate ?? null
 
       });
     }
@@ -603,23 +817,12 @@ export default function renderTeamProfile() {
       );
     }
 
-    if (
-      champions.reduce(
-        (sum, c) => sum + c.play,
-        0
-      ) > seasonGames
-    ) {
-
-      return error(
-        "Champion games cannot exceed total seasonal games."
-      );
-    }
-
     const player = {
 
-      season_games: seasonGames,
+      season_games: editingPlayer?.season_games ?? null,
 
-      most_played_champion: mostPlayed,
+      most_played_champion:
+        editingPlayer?.most_played_champion ?? null,
 
       name,
 

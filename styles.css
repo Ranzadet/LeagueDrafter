@@ -68,6 +68,15 @@ label { display: block; margin: 12px 0 6px; }
   flex-wrap: wrap;
 }
 .team-toolbar { justify-content: space-between; margin-bottom: 20px; }
+.team-opgg-sync {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 12px;
+  margin-bottom: 20px;
+}
+.team-opgg-sync label, .team-opgg-sync p { grid-column: 1 / -1; }
+.team-opgg-sync label { margin-bottom: 0; }
+.team-opgg-sync p { margin: 0; }
 .player-card, .draft-side, dialog {
   background: #1a1a1a;
   border: 1px solid #444;

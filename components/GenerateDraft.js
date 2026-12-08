@@ -140,12 +140,17 @@ export default function renderGenerateDraft() {
       team.players.some(p =>
         p.season_games == null ||
         (p.season_games > 0 && !p.most_played_champion) ||
-        p.champions.some(c => c.play == null)
+        p.champions.some(c =>
+          c.play == null ||
+          !Number.isInteger(c.comfort) ||
+          c.comfort < 1 ||
+          c.comfort > 10
+        )
       )
     ) {
 
       status.textContent =
-        "Edit each friendly player profile and enter seasonal game counts first.";
+        "Import your team’s OP.GG stats and set comfort for any new champions first.";
 
       return;
     }
