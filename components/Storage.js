@@ -59,9 +59,9 @@ function loadTeams() {
 function saveTeams(teams) {
   try {
     localStorage.setItem(
-      storageKey,
-      JSON.stringify(teams)
-    );
+    "draft-assistant-frontend-teams",
+    JSON.stringify(teams)
+  );
 
   } catch (error) {
     alert(

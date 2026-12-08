@@ -1,8 +1,16 @@
-import { $, make, roles, loadTeams, fillSelect } from "./Storage.js";
+import {
+  $,
+  make,
+  roles,
+  loadTeams,
+  fillSelect
+} from "./Storage.js";
 
 export default function renderGenerateDraft() {
+
   document.querySelector("main").outerHTML = `
     <main class="page">
+
       <h1>Generate Drafts</h1>
 
       <form id="draft-form" class="draft-form">
@@ -23,6 +31,7 @@ export default function renderGenerateDraft() {
         <label for="draft-style">Drafting Style</label>
 
         <select id="draft-style" name="style" required>
+
           <option value="">Select drafting style</option>
           <option>Comfort Picks</option>
           <option>Dive Composition</option>
@@ -31,22 +40,29 @@ export default function renderGenerateDraft() {
           <option>Pick / Skirmish</option>
           <option>Poke</option>
           <option>Split Push</option>
+
         </select>
 
         <label for="draft-side">Side Selection</label>
 
         <select id="draft-side" name="side" required>
+
           <option value="">Select side</option>
           <option value="blue">Blue Side</option>
           <option value="red">Red Side</option>
+
         </select>
 
         <button class="primary generate-button" type="submit">
           Generate
         </button>
 
-        <p id="generate-status" class="muted"
-           role="status" aria-live="polite"></p>
+        <p id="generate-status"
+           class="muted"
+           role="status"
+           aria-live="polite">
+        </p>
+
       </form>
     </main>
 
@@ -66,8 +82,12 @@ export default function renderGenerateDraft() {
             Cancel
           </button>
 
-          <button id="confirm-opponents" class="primary" type="submit">
+          <button id="confirm-opponents"
+                  class="primary"
+                  type="submit">
+
             Confirm & Generate Draft
+
           </button>
 
         </div>
@@ -89,7 +109,9 @@ export default function renderGenerateDraft() {
 
   let opponentData;
 
+
   $("draft-form").addEventListener("submit", async event => {
+
     event.preventDefault();
 
     const button = $("draft-form").querySelector(
@@ -107,8 +129,23 @@ export default function renderGenerateDraft() {
       team.players.length !== 5 ||
       team.players.some(p => !p.champions.length)
     ) {
+
       status.textContent =
         "Complete all five player profiles and champion pools first.";
+
+      return;
+    }
+
+    if (
+      team.players.some(p =>
+        p.season_games == null ||
+        (p.season_games > 0 && !p.most_played_champion) ||
+        p.champions.some(c => c.play == null)
+      )
+    ) {
+
+      status.textContent =
+        "Edit each friendly player profile and enter seasonal game counts first.";
 
       return;
     }
@@ -118,11 +155,15 @@ export default function renderGenerateDraft() {
     status.textContent = "Retrieving opponent information...";
 
     try {
+
       const response = await fetch("/api/opponents", {
+
         method: "POST",
+
         headers: {
           "Content-Type": "application/json"
         },
+
         body: JSON.stringify({
           link: $("opponent-link").value.trim()
         })
@@ -132,6 +173,7 @@ export default function renderGenerateDraft() {
         !(response.headers.get("content-type") || "")
           .includes("application/json")
       ) {
+
         throw new Error(
           "Opponent API returned non-JSON data (HTTP " +
           response.status + ")."
@@ -149,8 +191,25 @@ export default function renderGenerateDraft() {
         data.players.length !== 5 ||
         data.players.some(p => p.error)
       ) {
+
         throw new Error(
           "Unable to retrieve all five opponent profiles."
+        );
+      }
+
+      // Validate automatically retrieved seasonal games
+      const missingTotals = data.players.filter(player =>
+        !Number.isInteger(player.season_games) ||
+        player.season_games < 0
+      );
+
+      if (missingTotals.length > 0) {
+
+        throw new Error(
+          "Unable to retrieve total seasonal games for: " +
+          missingTotals.map(
+            p => p.game_name + "#" + p.tagline
+          ).join(", ")
         );
       }
 
@@ -160,18 +219,32 @@ export default function renderGenerateDraft() {
 
       $("opponent-error").textContent = "";
 
+      // Create opponent role assignment dialog
       data.players.forEach((player, index) => {
 
-        const row = make("div", "", "opponent-role-row");
+        const row = make(
+          "div",
+          "",
+          "opponent-role-row"
+        );
+
+        const info = make("div");
 
         const label = make(
           "label",
           player.game_name + "#" + player.tagline
         );
 
+        const games = make(
+          "p",
+          "Season games: " + player.season_games,
+          "muted"
+        );
+
         const select = make("select");
 
         select.id = "opponent-role-" + index;
+
         select.required = true;
 
         label.htmlFor = select.id;
@@ -181,7 +254,9 @@ export default function renderGenerateDraft() {
           ...roles.map(r => [r, r])
         ]);
 
-        row.append(label, select);
+        info.append(label, games);
+
+        row.append(info, select);
 
         $("opponent-role-list").append(row);
       });
@@ -191,15 +266,18 @@ export default function renderGenerateDraft() {
       $("opponent-dialog").showModal();
 
     } catch (error) {
+
       status.textContent = error.message;
 
     } finally {
+
       button.disabled = false;
     }
   });
 
 
   $("cancel-opponents").addEventListener("click", () => {
+
     $("opponent-dialog").close();
 
     $("generate-status").textContent = "";
@@ -207,6 +285,7 @@ export default function renderGenerateDraft() {
 
 
   $("opponent-form").addEventListener("submit", async event => {
+
     event.preventDefault();
 
     const assigned = opponentData.players.map(
@@ -217,6 +296,7 @@ export default function renderGenerateDraft() {
       new Set(assigned).size !== 5 ||
       assigned.some(r => !roles.includes(r))
     ) {
+
       $("opponent-error").textContent =
         "Each opponent must have a unique position.";
 
@@ -235,22 +315,35 @@ export default function renderGenerateDraft() {
 
     // Create enemy team profile
     const enemyTeam = {
+
       id: "opponent",
+
       name: "Enemy Team",
 
       players: players.map(player => ({
+
         name: player.game_name + "#" + player.tagline,
 
         role: player.role,
 
         style: "",
 
+        season_games: player.season_games,
+
+        most_played_champion:
+          player.most_champions?.[0]?.name ?? null,
+
         champions: (player.most_champions || []).map(
           champion => ({
+
             name: champion.name,
+
             comfort: null,
+
             play: champion.play,
+
             win_rate: champion.win_rate
+
           })
         )
       }))
@@ -261,6 +354,7 @@ export default function renderGenerateDraft() {
     );
 
     const style = $("draft-style").value;
+
     const side = $("draft-side").value;
 
     const button = $("confirm-opponents");
@@ -273,16 +367,25 @@ export default function renderGenerateDraft() {
       "Calculating picks and bans...";
 
     try {
+
       const response = await fetch("/api/draft", {
+
         method: "POST",
+
         headers: {
           "Content-Type": "application/json"
         },
+
         body: JSON.stringify({
+
           our_team: team,
+
           enemy_team: enemyTeam,
+
           style,
+
           side
+
         })
       });
 
@@ -290,6 +393,7 @@ export default function renderGenerateDraft() {
         !(response.headers.get("content-type") || "")
           .includes("application/json")
       ) {
+
         throw new Error(
           "Draft API returned non-JSON data (HTTP " +
           response.status + ")."
@@ -304,29 +408,36 @@ export default function renderGenerateDraft() {
 
       // Save opponent information and generated draft
       localStorage.setItem(
-        "draft-assistant-opponent-data",
-        JSON.stringify({
-          ...opponentData,
-          players,
-          team_profile: enemyTeam,
-          draft
-        })
-      );
+  "draft-assistant-opponent-data",
+  JSON.stringify({
+    ...opponentData,
+    players,
+    team_profile: enemyTeam,
+    draft
+  })
+);
 
       // Navigate to draft result
       const params = new URLSearchParams({
+
         page: "draft",
+
         team: team.id,
+
         style,
+
         side
+
       });
 
       location.href = "index.html?" + params.toString();
 
     } catch (error) {
+
       $("opponent-error").textContent = error.message;
 
     } finally {
+
       button.disabled = false;
 
       $("cancel-opponents").disabled = false;

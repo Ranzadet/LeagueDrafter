@@ -1,6 +1,7 @@
 import { $, make, loadTeams } from "./Storage.js";
 
 export default function renderDraftResult() {
+
   document.querySelector("main").outerHTML = `
     <main class="page view-team" id="draft-page">
 
@@ -15,13 +16,19 @@ export default function renderDraftResult() {
       <div id="draft-board" class="draft-board">
 
         <section class="draft-side blue" id="blue-side">
+
           <h2 id="blue-title">Blue Side</h2>
+
           <div id="blue-slots"></div>
+
         </section>
 
         <section class="draft-side red" id="red-side">
+
           <h2 id="red-title">Red Side</h2>
+
           <div id="red-slots"></div>
+
         </section>
 
       </div>
@@ -75,40 +82,57 @@ export default function renderDraftResult() {
   const teamName = team?.name || "Your Team";
 
   $("blue-title").textContent =
-    "Blue Side — " + (side === "blue" ? teamName : "Opponent");
+    "Blue Side — " + (
+      side === "blue" ? teamName : "Opponent"
+    );
 
   $("red-title").textContent =
-    "Red Side — " + (side === "red" ? teamName : "Opponent");
+    "Red Side — " + (
+      side === "red" ? teamName : "Opponent"
+    );
 
   $("draft-context").textContent =
     (params.get("style") || "Draft") +
     " · No generated draft loaded";
 
   const slots = {
+
     blue: {},
+
     red: {}
+
   };
 
   for (const s of ["blue", "red"]) {
+
     for (const type of ["ban", "pick"]) {
+
       for (let i = 1; i <= 5; i++) {
+
         slots[s][type + i] = "";
+
       }
     }
   }
 
-  // Retrieve the calculated draft from localStorage
+  // Retrieve generated draft
   const saved = JSON.parse(
     localStorage.getItem("draft-assistant-opponent-data")
   );
 
   const draft = saved?.draft;
 
-  // Assign generated champion names to pick and ban slots
   if (draft?.slots) {
-    Object.assign(slots.blue, draft.slots.blue);
 
-    Object.assign(slots.red, draft.slots.red);
+    Object.assign(
+      slots.blue,
+      draft.slots.blue
+    );
+
+    Object.assign(
+      slots.red,
+      draft.slots.red
+    );
 
     $("draft-context").textContent =
       "Your style: " + draft.our_playstyle +
@@ -122,6 +146,7 @@ export default function renderDraftResult() {
 
 
   function renderDraft() {
+
     for (const s of ["blue", "red"]) {
 
       const container = $(s + "-slots");
@@ -131,29 +156,46 @@ export default function renderDraftResult() {
       const prefix = s === "blue" ? "B" : "R";
 
       const groups = [
+
         ["Bans 1–3", "ban", [1, 2, 3]],
+
         ["Picks 1–3", "pick", [1, 2, 3]],
+
         ["Bans 4–5", "ban", [4, 5]],
+
         ["Picks 4–5", "pick", [4, 5]]
+
       ];
 
       for (const [heading, type, numbers] of groups) {
 
-        container.append(make("h3", heading));
+        container.append(
+          make("h3", heading)
+        );
 
         const group = make(
+
           "div",
+
           "",
+
           type === "ban"
-            ? "ban-group" + (numbers.length === 2 ? " second" : "")
+            ? "ban-group" + (
+                numbers.length === 2 ? " second" : ""
+              )
             : "pick-group"
+
         );
 
         numbers.forEach(i => {
 
           const key = type + i;
 
-          const slot = make("div", "", type + "-slot");
+          const slot = make(
+            "div",
+            "",
+            type + "-slot"
+          );
 
           const label = type === "ban"
             ? "Ban " + i
@@ -165,7 +207,11 @@ export default function renderDraftResult() {
 
           if (editing) {
 
-            const input = make("input", "", "slot-input");
+            const input = make(
+              "input",
+              "",
+              "slot-input"
+            );
 
             input.value = slots[s][key];
 
@@ -218,7 +264,11 @@ export default function renderDraftResult() {
       ];
 
       const names = inputs
-        .map(i => i.value.trim().toLowerCase())
+
+        .map(i =>
+          i.value.toLowerCase().replace(/[^a-z0-9]/g, "")
+        )
+
         .filter(Boolean);
 
       if (new Set(names).size !== names.length) {
@@ -230,8 +280,10 @@ export default function renderDraftResult() {
       }
 
       inputs.forEach(input => {
+
         slots[input.dataset.side][input.dataset.slot] =
           input.value.trim();
+
       });
     }
 
@@ -278,7 +330,11 @@ function fetchOpponents() {
   results.replaceChildren();
 
   data.players.forEach(player => {
-    results.append(renderPlayer(player));
+
+    results.append(
+      renderPlayer(player)
+    );
+
   });
 
   $("team-status").textContent =
@@ -288,28 +344,41 @@ function fetchOpponents() {
 
 function renderPlayer(player) {
 
-  const card = make("article", "", "team-member");
+  const card = make(
+    "article",
+    "",
+    "team-member"
+  );
 
   if (player.error) {
 
     card.append(
+
       make("h3", player.game_name),
+
       make("p", player.error, "error")
+
     );
 
     return card;
   }
 
-  // Player information
-  const profile = make("div", "", "member-profile");
+  const profile = make(
+    "div",
+    "",
+    "member-profile"
+  );
 
-  const username = player.game_name + "#" + player.tagline;
+  const username =
+    player.game_name + "#" + player.tagline;
 
   let rank = "Unranked / Unavailable";
 
   if (player.solo_rank) {
 
-    const tier = String(player.solo_rank.tier || "Unknown");
+    const tier = String(
+      player.solo_rank.tier || "Unknown"
+    );
 
     const division = player.solo_rank.division;
 
@@ -327,6 +396,7 @@ function renderPlayer(player) {
   }
 
   profile.append(
+
     make("h3", username),
 
     make("p", rank, "member-rank"),
@@ -346,28 +416,49 @@ function renderPlayer(player) {
     profile.append(
       make(
         "p",
+
         player.role_percentage + "% of " +
         player.role_sample_size + " recent ranked games",
+
         "muted"
       )
     );
   }
 
+  profile.append(
+    make(
+      "p",
+      "Season games: " + (player.season_games ?? "—"),
+      "muted"
+    )
+  );
+
   card.append(profile);
 
   // Champion information
-  const heading = make("h3", "Top 5 Champions");
+  const heading = make(
+    "h3",
+    "Top 5 Champions"
+  );
 
   card.append(heading);
 
-  const table = make("table", "", "member-champions");
+  const table = make(
+    "table",
+    "",
+    "member-champions"
+  );
 
   const header = table.createTHead().insertRow();
 
   header.append(
+
     make("th", "Champion"),
+
     make("th", "Games"),
+
     make("th", "WR")
+
   );
 
   const tbody = table.createTBody();
@@ -387,9 +478,13 @@ function renderPlayer(player) {
         : "negative-wr";
 
     row.append(
+
       make("td", champion.name),
+
       make("td", String(champion.play ?? "—")),
+
       make("td", winRate, winRateClass)
+
     );
   });
 
@@ -398,14 +493,20 @@ function renderPlayer(player) {
   if (!(player.most_champions || []).length) {
 
     card.append(
-      make("p", "No champion statistics available.", "muted")
+      make(
+        "p",
+        "No champion statistics available.",
+        "muted"
+      )
     );
   }
 
   card.append(
     make(
       "p",
-      "Queue: " + (player.champion_game_type || "Unknown"),
+      "Queue: " + (
+        player.champion_game_type || "Unknown"
+      ),
       "muted"
     )
   );
