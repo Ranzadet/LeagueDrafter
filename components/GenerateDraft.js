@@ -1,4 +1,4 @@
-import { $, loadTeams, fillSelect, opggKey } from "./Storage.js";
+import { $, make, roles, loadTeams, fillSelect } from "./Storage.js";
 
 export default function renderGenerateDraft() {
   document.querySelector("main").outerHTML = `
@@ -45,12 +45,41 @@ export default function renderGenerateDraft() {
           Generate
         </button>
 
-        <p id="generate-status" class="muted" role="status" aria-live="polite"></p>
+        <p id="generate-status" class="muted"></p>
+
       </form>
     </main>
+
+    <dialog id="opponent-dialog">
+
+      <form id="opponent-form">
+
+        <h2>Assign Enemy Team Roles</h2>
+
+        <div id="opponent-role-list"></div>
+
+        <p id="opponent-error" class="error"></p>
+
+        <div class="actions">
+
+          <button id="cancel-opponents" type="button">
+            Cancel
+          </button>
+
+          <button class="primary" type="submit">
+            Confirm & Generate Draft
+          </button>
+
+        </div>
+
+      </form>
+
+    </dialog>
   `;
 
   const teams = loadTeams();
+
+  let opponentData = null;
 
   fillSelect(
     $("draft-team"),
@@ -60,15 +89,55 @@ export default function renderGenerateDraft() {
     ]
   );
 
+
+  function assignRoles() {
+    const container = $("opponent-role-list");
+
+    container.replaceChildren();
+
+    $("opponent-error").textContent = "";
+
+    opponentData.players.forEach((player, index) => {
+
+      const row = make("div", "", "opponent-role-row");
+
+      const name = make(
+        "label",
+        player.game_name + "#" + player.tagline
+      );
+
+      const select = make("select");
+
+      select.id = "opponent-role-" + index;
+      select.required = true;
+
+      name.htmlFor = select.id;
+
+      fillSelect(select, [
+        ["", "Select Position"],
+        ...roles.map(role => [role, role])
+      ]);
+
+      row.append(name, select);
+
+      container.append(row);
+    });
+
+    $("opponent-dialog").showModal();
+  }
+
+
   $("draft-form").addEventListener("submit", async event => {
     event.preventDefault();
 
     const button = $("draft-form").querySelector(
       'button[type="submit"]'
     );
+
     const status = $("generate-status");
 
     button.disabled = true;
+
     status.textContent = "Retrieving opponent information...";
 
     try {
@@ -85,35 +154,105 @@ export default function renderGenerateDraft() {
       const data = await response.json();
 
       if (!response.ok) {
-        const message = data && typeof data.error === "string"
-          ? data.error
-          : "Unable to retrieve OP.GG data.";
-
-        throw new Error(message);
+        throw new Error(data.error);
       }
 
-      if (!data || !Array.isArray(data.players)) {
-        throw new Error("The server returned invalid opponent data.");
+      if (
+        !Array.isArray(data.players) ||
+        data.players.length !== 5 ||
+        data.players.some(player => player.error)
+      ) {
+        throw new Error(
+          "Unable to retrieve all five opponent profiles."
+        );
       }
 
-      localStorage.setItem(
-        opggKey,
-        JSON.stringify(data)
-      );
+      opponentData = data;
 
-      const params = new URLSearchParams({
-        page: "draft",
-        team: $("draft-team").value,
-        style: $("draft-style").value,
-        side: $("draft-side").value
-      });
+      status.textContent = "Assign opponent roles.";
 
-      location.href = "index.html?" + params.toString();
+      assignRoles();
+
     } catch (error) {
-      status.textContent = error instanceof Error
-        ? error.message
-        : "Unable to retrieve OP.GG data.";
+      status.textContent = error.message;
+
+    } finally {
       button.disabled = false;
     }
+  });
+
+
+  $("cancel-opponents").addEventListener("click", () => {
+    $("opponent-dialog").close();
+    $("generate-status").textContent = "";
+  });
+
+
+  $("opponent-form").addEventListener("submit", event => {
+    event.preventDefault();
+
+    const assignedRoles = opponentData.players.map(
+      (player, index) => $("opponent-role-" + index).value
+    );
+
+    if (
+      assignedRoles.some(role => !roles.includes(role)) ||
+      new Set(assignedRoles).size !== 5
+    ) {
+      $("opponent-error").textContent =
+        "Each player must have a unique position.";
+
+      return;
+    }
+
+    // Assign positions to the original OP.GG data
+    opponentData.players.forEach((player, index) => {
+      player.role = assignedRoles[index];
+    });
+
+    // Sort players by position
+    opponentData.players.sort(
+      (a, b) => roles.indexOf(a.role) - roles.indexOf(b.role)
+    );
+
+    // Create an enemy team profile
+    const enemyTeam = {
+      id: "opponent",
+      name: "Enemy Team",
+
+      players: opponentData.players.map(player => ({
+        name: player.game_name + "#" + player.tagline,
+
+        role: player.role,
+
+        style: "",
+
+        champions: (player.most_champions || []).map(champion => ({
+          name: champion.name,
+          comfort: null,
+          play: champion.play,
+          win_rate: champion.win_rate
+        }))
+      }))
+    };
+
+    // Add team profile to existing opponent data
+    opponentData.team_profile = enemyTeam;
+
+    // Save to localStorage
+    localStorage.setItem(
+      "draft-assistant-opponent-data",
+      JSON.stringify(opponentData)
+    );
+
+    // Navigate to draft result
+    const params = new URLSearchParams({
+      page: "draft",
+      team: $("draft-team").value,
+      style: $("draft-style").value,
+      side: $("draft-side").value
+    });
+
+    location.href = "index.html?" + params.toString();
   });
 }

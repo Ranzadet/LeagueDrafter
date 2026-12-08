@@ -219,3 +219,16 @@ dialog::backdrop { background: #000b; }
 .negative-wr {
   color: #ff6666;
 }
+
+
+.opponent-role-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.opponent-role-row label {
+  margin: 0;
+}

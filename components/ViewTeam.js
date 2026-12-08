@@ -33,7 +33,7 @@ export function renderPlayer(player) {
   profile.append(
     make("h3", username),
     make("p", rank, "member-rank"),
-    make("p", "Role: " + (player.most_played_role || "Unknown"))
+    make("p", "Role: " + (player.role || "Unknown"))
   );
 
   card.append(profile);
