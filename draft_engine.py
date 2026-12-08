@@ -1,5 +1,6 @@
 import asyncio
 import csv
+import json
 import math
 from pathlib import Path
 
@@ -34,12 +35,14 @@ def champion_key(name):
 
 
 def load_scores():
+
     path = BASE_DIR / "LeagueDrafter_Champion_Scores.csv"
 
     if not path.exists():
         path = BASE_DIR / "Champ_Scores.csv"
 
     with open(path, encoding="utf-8-sig", newline="") as file:
+
         return {
             champion_key(row["Champion"]): {
                 style: float(
@@ -53,6 +56,7 @@ def load_scores():
 
 
 def load_matchups():
+
     with open(
         BASE_DIR / "team_comp_matchups.csv",
         encoding="utf-8-sig",
@@ -74,7 +78,29 @@ def load_matchups():
     }
 
 
+# Load champion role restrictions
+def load_champion_roles():
+
+    with open(
+        BASE_DIR / "champion_roles.json",
+        encoding="utf-8-sig"
+    ) as file:
+
+        data = json.load(file)
+
+    return {
+        role: {
+            champion_key(name)
+            for name in data[
+                "sup" if role == "Support" else role
+            ]
+        }
+        for role in ROLES
+    }
+
+
 def win_rate_fraction(value):
+
     if value is None or isinstance(value, bool):
         return None
 
@@ -93,6 +119,7 @@ def win_rate_fraction(value):
 
 
 def extract_base_winrates(stats, champion_names):
+
     if hasattr(stats, "model_dump"):
         stats = stats.model_dump(mode="json")
 
@@ -105,7 +132,9 @@ def extract_base_winrates(stats, champion_names):
             "stats",
             "results"
         ):
+
             if isinstance(stats.get(field), (list, dict)):
+
                 return extract_base_winrates(
                     stats[field],
                     champion_names
@@ -118,6 +147,7 @@ def extract_base_winrates(stats, champion_names):
         ]
 
     if not isinstance(stats, list):
+
         raise ValueError(
             "Unrecognized OP.GG champion statistics format."
         )
@@ -161,10 +191,13 @@ def extract_base_winrates(stats, champion_names):
             )
 
             if rate is not None:
+
                 rates[champion_key(name)] = rate
+
                 break
 
     if not rates:
+
         raise ValueError(
             "No overall win rates found in OP.GG statistics. "
             "Inspect champion_stats.json and update "
@@ -175,6 +208,7 @@ def extract_base_winrates(stats, champion_names):
 
 
 async def fetch_base_winrates():
+
     from opgg.opgg import OPGG
 
     async with OPGG() as opgg:
@@ -182,6 +216,7 @@ async def fetch_base_winrates():
         stats = await opgg.get_champion_stats_async()
 
         if not stats:
+
             raise ValueError(
                 "OP.GG returned no champion statistics."
             )
@@ -189,6 +224,7 @@ async def fetch_base_winrates():
         champions = await opgg.get_all_champions_async()
 
         if not champions:
+
             raise ValueError(
                 "OP.GG returned no champion names."
             )
@@ -202,6 +238,7 @@ async def fetch_base_winrates():
 
 
 def get_base_winrates():
+
     return asyncio.run(
         asyncio.wait_for(
             fetch_base_winrates(),
@@ -211,12 +248,14 @@ def get_base_winrates():
 
 
 def ordered_players(team):
+
     players = team.get("players", [])
 
     if (
         len(players) != 5 or
         {p.get("role") for p in players} != set(ROLES)
     ):
+
         raise ValueError(
             "Both teams must have exactly one player in each role."
         )
@@ -230,12 +269,15 @@ def ordered_players(team):
 def game_count(value, label):
 
     if value is None or isinstance(value, bool) or value == "":
+
         raise ValueError(f"Missing {label}.")
 
     try:
+
         number = float(value)
 
     except (ValueError, TypeError):
+
         raise ValueError(f"Invalid {label}.") from None
 
     if (
@@ -243,6 +285,7 @@ def game_count(value, label):
         number < 0 or
         not number.is_integer()
     ):
+
         raise ValueError(
             f"{label} must be a nonnegative whole number."
         )
@@ -250,17 +293,21 @@ def game_count(value, label):
     return int(number)
 
 
+# Construct champion pools for each player
 def build_pools(team, scores, rates, enemy=False):
 
     pools = []
+
     missing = set()
 
     for player in ordered_players(team):
 
         player_name = player.get("name", player["role"])
+
         champions = player.get("champions") or []
 
         if not champions:
+
             raise ValueError(
                 f"No champion pool for {player_name}."
             )
@@ -279,6 +326,7 @@ def build_pools(team, scores, rates, enemy=False):
         ]
 
         if sum(counts) > total:
+
             raise ValueError(
                 f"Champion games exceed total season games "
                 f"for {player_name}."
@@ -287,11 +335,13 @@ def build_pools(team, scores, rates, enemy=False):
         most_name = player.get("most_played_champion")
 
         if enemy and total > 0 and not most_name and max(counts) > 0:
+
             most_name = champions[
                 counts.index(max(counts))
             ]["name"]
 
         if not enemy and total > 0 and not most_name:
+
             raise ValueError(
                 f"Enter the season's most-played champion "
                 f"for {player_name}."
@@ -304,10 +354,13 @@ def build_pools(team, scores, rates, enemy=False):
         for champion, games in zip(champions, counts):
 
             name = champion["name"]
+
             key = champion_key(name)
 
             if key not in scores or key not in rates:
+
                 missing.add(name)
+
                 continue
 
             # Estimated comfortability
@@ -321,37 +374,70 @@ def build_pools(team, scores, rates, enemy=False):
             frequency = games / total * 0.1 if total else 0.0
 
             if enemy:
+
                 comfort = estimated
 
             else:
+
                 try:
+
                     comfort = float(champion["comfort"])
 
                 except (KeyError, TypeError, ValueError):
+
                     raise ValueError(
                         f"Invalid comfortability for "
                         f"{player_name}: {name}."
                     ) from None
 
                 if not 1 <= comfort <= 10:
+
                     raise ValueError(
                         f"Invalid comfortability for "
                         f"{player_name}: {name}."
                     )
 
             pool.append({
+
                 "name": name,
+
                 "key": key,
+
                 "comfort": comfort,
+
                 "estimated_comfort": estimated,
+
                 "frequency": frequency,
+
                 "base_winrate": rates[key],
+
                 "styles": scores[key]
+
             })
 
         pools.append(pool)
 
     return pools, missing
+
+
+# Restrict champion picks based on assigned player roles
+def filter_pick_pools(pools, champion_roles):
+
+    filtered = []
+
+    for role, pool in zip(ROLES, pools):
+
+        allowed = champion_roles[role]
+
+        valid_champions = [
+            champion
+            for champion in pool
+            if champion["key"] in allowed
+        ]
+
+        filtered.append(valid_champions)
+
+    return filtered
 
 
 # Our pick calculation and opponent pick calculation
@@ -411,6 +497,7 @@ def choose(pools, score, used):
         result.append(best)
 
         if best:
+
             used.add(best["key"])
 
     return result
@@ -420,6 +507,7 @@ def choose(pools, score, used):
 def strongest_style(picks):
 
     if not any(picks):
+
         raise ValueError(
             "Cannot infer a team composition "
             "without any available picks."
@@ -436,6 +524,7 @@ def strongest_style(picks):
     return max(totals, key=totals.get), totals
 
 
+# Generate the complete draft
 def generate_draft(
     our_team,
     enemy_team,
@@ -445,7 +534,10 @@ def generate_draft(
 ):
 
     scores = load_scores()
+
     matchups = load_matchups()
+
+    champion_roles = load_champion_roles()
 
     style = style.replace(
         "Pick / Skirmish",
@@ -453,17 +545,21 @@ def generate_draft(
     )
 
     if style not in STYLES and style != "Comfort Picks":
+
         raise ValueError("Invalid drafting style.")
 
     if side not in ("blue", "red"):
+
         raise ValueError("Invalid draft side.")
 
+    # Construct our team's champion pools
     our_pools, our_missing = build_pools(
         our_team,
         scores,
         base_winrates
     )
 
+    # Construct opponent's champion pools
     enemy_pools, enemy_missing = build_pools(
         enemy_team,
         scores,
@@ -471,11 +567,23 @@ def generate_draft(
         enemy=True
     )
 
+    # Filter our champion pools based on player roles
+    our_pick_pools = filter_pick_pools(
+        our_pools,
+        champion_roles
+    )
+
+    # Filter opponent champion pools based on player roles
+    enemy_pick_pools = filter_pick_pools(
+        enemy_pools,
+        champion_roles
+    )
+
     fit_style = None if style == "Comfort Picks" else style
 
     # Preliminary opponent picks
     enemy_preliminary = choose(
-        enemy_pools,
+        enemy_pick_pools,
         lambda c: pick_score(c, enemy=True),
         set()
     )
@@ -490,7 +598,7 @@ def generate_draft(
     if not fit_style:
 
         our_preliminary = choose(
-            our_pools,
+            our_pick_pools,
             pick_score,
             set()
         )
@@ -499,18 +607,20 @@ def generate_draft(
             our_preliminary
         )
 
-    # Prevent duplicate picks and bans
+    # Shared set to prevent duplicate picks and bans
     used = set()
 
     other_side = "red" if side == "blue" else "blue"
 
     bans = {}
 
+    # Role-restricted champion pools for picks
     pick_pools = {
-        side: our_pools,
-        other_side: enemy_pools
+        side: our_pick_pools,
+        other_side: enemy_pick_pools
     }
 
+    # Original champion pools for bans
     ban_pools = {
         side: enemy_pools,
         other_side: our_pools
@@ -572,29 +682,55 @@ def generate_draft(
 
     warnings = []
 
+    # Check whether each player has role-eligible champions
+    for team_name, pools in (
+        ("Your team", our_pick_pools),
+        ("Opponent", enemy_pick_pools)
+    ):
+
+        for role, pool in zip(ROLES, pools):
+
+            if not pool:
+
+                warnings.append(
+                    f"{team_name}: No eligible champions "
+                    f"with scoring data for {role}."
+                )
+
+    # Check missing champion scores or base win rates
     missing = sorted(our_missing | enemy_missing)
 
     if missing:
+
         warnings.append(
             "Missing champion scores or OP.GG base win rates: "
             + ", ".join(missing)
         )
 
+    # Check empty draft slots
     if any(
         not value
         for team in slots.values()
         for value in team.values()
     ):
+
         warnings.append(
             "Some slots are empty because no eligible "
             "unused champion remained in that player's pool."
         )
 
     return {
+
         "slots": slots,
+
         "our_playstyle": our_style,
+
         "opponent_playstyle": enemy_style,
+
         "opponent_style_totals": enemy_totals,
+
         "warnings": warnings,
-        "scoring_version": "season-frequency-v2"
+
+        "scoring_version": "season-frequency-role-v3"
+
     }
